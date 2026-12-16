@@ -1,0 +1,17 @@
+{
+  "id": "t095",
+  "subject": "how recommendation algorithms shape feeds",
+  "yt_title": "Your Feed Is Learning From Every Swipe 👆 #shorts",
+  "scenes": [
+    {"text": "Your feed isn't in time order. Almost everything was picked for you, and you've been training it.", "headline": "PICKED FOR YOU", "emoji": "🎯", "stock": "phone scrolling"},
+    {"text": "It tracks what you like, share and comment on, and especially how long you watch before scrolling.", "headline": "WATCH TIME", "emoji": "⏱️", "stock": "watching phone"},
+    {"text": "Even a pause or rewatch counts, and skipping fast says you're not interested.", "headline": "EVERY SWIPE", "emoji": "👆", "stock": "finger swipe screen"},
+    {"text": "It also compares you with similar users. If they loved a video, you'll likely see it too.", "headline": "PEOPLE LIKE YOU", "emoji": "👥", "stock": "people with phones"},
+    {"text": "Then it ranks options and serves the ones it predicts will keep you watching.", "headline": "RANKING", "emoji": "🏆", "stock": "data visualization"},
+    {"text": "This creates a loop: watch more of something, get more of it, and your feed narrows.", "headline": "THE LOOP", "emoji": "🔄", "stock": "social media"},
+    {"text": "The good news: you can steer it. Tap 'not interested', search new topics, or clear your watch history.", "headline": "TAKE CONTROL", "emoji": "🕹️", "stock": "phone settings"},
+    {"text": "Follow Wonderlooping for more curious stuff.", "headline": "FOLLOW FOR MORE", "emoji": "🔁", "stock": "phone screen glow"}
+  ],
+  "description": "Recommendation algorithms rank content using signals like watch time, likes, skips and the behaviour of similar users. This can create feedback loops, but your actions can steer what you see.\n\nFollow Wonderlooping for curious stuff every day! 🌀",
+  "tags": ["algorithm", "social media", "recommendations", "technology", "ai", "shorts"]
+}

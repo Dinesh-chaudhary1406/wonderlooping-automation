@@ -1,0 +1,16 @@
+{
+  "id": "t226",
+  "subject": "how self-driving cars interpret roads",
+  "yt_title": "How Self-Driving Cars Actually See the Road 🚗 #shorts",
+  "scenes": [
+    {"text": "A self-driving car makes decisions many times every second, with no human at the wheel. So how does it see?", "headline": "NO DRIVER", "emoji": "🚗", "stock": "self driving car"},
+    {"text": "Cameras read lane lines, traffic lights and signs. Radar measures how far away other vehicles are, even in rain.", "headline": "CAMERAS & RADAR", "emoji": "📷", "stock": "car camera"},
+    {"text": "Many also use lidar, which fires laser pulses to build a 3D map of everything around the car.", "headline": "LASER MAP", "emoji": "🔦", "stock": "lidar scan"},
+    {"text": "AI software, trained on huge numbers of examples, labels it all: car, cyclist, pedestrian, cone.", "headline": "LABEL IT ALL", "emoji": "🏷️", "stock": "pedestrians crossing"},
+    {"text": "Then it predicts what each one might do next and plans a safe path, like slowing for someone about to cross.", "headline": "PREDICT & PLAN", "emoji": "🧭", "stock": "city traffic"},
+    {"text": "Driverless taxis already carry passengers in some cities. But most cars sold today only assist, and still need a human paying attention.", "headline": "MOSTLY ASSIST", "emoji": "👀", "stock": "highway driving"},
+    {"text": "Follow Wonderlooping for more curious stuff.", "headline": "FOLLOW FOR MORE", "emoji": "🔁", "stock": "road at night"}
+  ],
+  "description": "Self-driving systems combine cameras, radar and often lidar, then use AI to identify objects, predict their movement and plan a path. Robotaxis operate in some cities, but most cars today offer driver assistance only.\n\nFollow Wonderlooping for curious stuff every day! 🌀",
+  "tags": ["self driving cars", "autonomous vehicles", "ai", "future tech", "technology", "shorts"]
+}

@@ -1,0 +1,17 @@
+{
+  "id": "t098",
+  "subject": "how voice assistants recognise speech",
+  "yt_title": "How Voice Assistants Turn Your Voice Into Words 🎙️ #shorts",
+  "scenes": [
+    {"text": "Your voice is just vibrating air. So how does a speaker turn it into 'set a timer'?", "headline": "VIBRATING AIR", "emoji": "🗣️", "stock": "smart speaker"},
+    {"text": "First, the device listens locally for its wake word. Only then does it process your request.", "headline": "WAKE WORD", "emoji": "👂", "stock": "speaker light"},
+    {"text": "Your voice becomes a spectrogram, a picture showing which pitches are loud at each moment.", "headline": "SOUND PICTURE", "emoji": "🎙️", "stock": "sound waves"},
+    {"text": "A neural network trained on huge amounts of speech matches those patterns to likely words.", "headline": "SOUND TO WORDS", "emoji": "🧠", "stock": "ai abstract"},
+    {"text": "Context helps. 'Ice cream' and 'I scream' sound alike, so a language model picks the phrase that makes more sense.", "headline": "I SCREAM?", "emoji": "🍦", "stock": "ice cream cone"},
+    {"text": "Next, it works out your intent, like 'timer, ten minutes', and does it.", "headline": "GET THE INTENT", "emoji": "🎯", "stock": "kitchen timer"},
+    {"text": "Finally, it answers with a synthetic voice. Listening, understanding and talking, often within a second or two.", "headline": "TALKS BACK", "emoji": "🔊", "stock": "person talking to speaker"},
+    {"text": "Follow Wonderlooping for more curious stuff.", "headline": "FOLLOW FOR MORE", "emoji": "🔁", "stock": "smart home"}
+  ],
+  "description": "Voice assistants detect a wake word, convert speech into a spectrogram, use neural networks and language models to find the words and intent, then reply with synthetic speech.\n\nFollow Wonderlooping for curious stuff every day! 🌀",
+  "tags": ["voice assistant", "speech recognition", "ai", "technology", "smart speaker", "shorts"]
+}

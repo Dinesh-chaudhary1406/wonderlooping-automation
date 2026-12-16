@@ -1,0 +1,17 @@
+{
+  "id": "t097",
+  "subject": "what cloud computing actually means",
+  "yt_title": "The Cloud Is Just Someone Else's Computer ☁️ #shorts",
+  "scenes": [
+    {"text": "Your photos aren't floating in the sky. 'The cloud' is really someone else's computers, lots of them.", "headline": "NOT IN THE SKY", "emoji": "☁️", "stock": "clouds sky"},
+    {"text": "Those computers fill giant buildings called data centres, packed with servers, cooling and backup power.", "headline": "DATA CENTRES", "emoji": "🏢", "stock": "data center"},
+    {"text": "Cloud computing means renting that power over the internet instead of buying and running your own machines.", "headline": "RENT, DON'T BUY", "emoji": "🔑", "stock": "server racks"},
+    {"text": "Companies pay for what they use, like electricity, turning power up for busy days and back down.", "headline": "PAY AS YOU GO", "emoji": "🔌", "stock": "power switch"},
+    {"text": "You use it constantly: email, streaming, shared documents and photo backups.", "headline": "YOU USE IT", "emoji": "📧", "stock": "laptop email"},
+    {"text": "Big providers like Amazon, Microsoft and Google run networks of data centres around the world.", "headline": "THE GIANTS", "emoji": "🌐", "stock": "globe network"},
+    {"text": "And the name? Engineers drew the internet as a fluffy cloud in network diagrams. The nickname stuck.", "headline": "WHY 'CLOUD'?", "emoji": "💭", "stock": "whiteboard diagram"},
+    {"text": "Follow Wonderlooping for more curious stuff.", "headline": "FOLLOW FOR MORE", "emoji": "🔁", "stock": "server room"}
+  ],
+  "description": "Cloud computing means renting servers, storage and software over the internet from providers' data centres, paying for what you use. The name comes from the cloud symbol engineers used for the internet in diagrams.\n\nFollow Wonderlooping for curious stuff every day! 🌀",
+  "tags": ["cloud computing", "technology", "internet", "data centers", "tech explained", "shorts"]
+}

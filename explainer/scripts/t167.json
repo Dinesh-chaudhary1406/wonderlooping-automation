@@ -1,0 +1,17 @@
+{
+  "id": "t167",
+  "subject": "how electric motors turn energy into motion",
+  "yt_title": "How a Motor Turns Electricity Into Spin ⚙️ #shorts",
+  "scenes": [
+    {"text": "Fans, mixers and electric cars all rely on one trick: magnets pushing on electricity.", "headline": "ONE TRICK", "emoji": "⚙️", "stock": "ceiling fan spinning"},
+    {"text": "When electric current flows through a wire inside a magnetic field, the wire gets pushed sideways.", "headline": "THE PUSH", "emoji": "🧲", "stock": "magnet close up"},
+    {"text": "Bend the wire into a loop, and one side is pushed up, the other down. It starts to turn.", "headline": "LOOP TURNS", "emoji": "🔄", "stock": "copper wire coil"},
+    {"text": "But after half a turn, the push would reverse and stop it.", "headline": "HALF TURN", "emoji": "⏸️", "stock": "motor inside"},
+    {"text": "So simple motors use a switch called a commutator that flips the current every half turn, keeping the spin going.", "headline": "THE FLIP", "emoji": "🔀", "stock": "electric motor parts"},
+    {"text": "Many motors use alternating current instead, making a magnetic field that rotates and drags the rotor along.", "headline": "SPINNING FIELD", "emoji": "🌪️", "stock": "industrial motor"},
+    {"text": "Large motors can turn over 90 percent of their electricity into motion, far more than a petrol engine.", "headline": "90% EFFICIENT", "emoji": "🚗", "stock": "electric car"},
+    {"text": "Follow Wonderlooping for more curious stuff.", "headline": "FOLLOW FOR MORE", "emoji": "🔁", "stock": "factory machines"}
+  ],
+  "description": "Electric motors work because a current-carrying wire in a magnetic field feels a force. Coils, commutators or rotating magnetic fields keep the rotor spinning, and large motors can exceed 90% efficiency.\n\nFollow Wonderlooping for curious stuff every day! 🌀",
+  "tags": ["electric motor", "engineering", "physics", "electricity", "magnets", "shorts"]
+}

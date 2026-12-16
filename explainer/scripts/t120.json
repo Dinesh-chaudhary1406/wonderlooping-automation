@@ -1,0 +1,58 @@
+{
+  "id": "t120",
+  "subject": "why barcodes have different patterns",
+  "yt_title": "What Barcode Stripes Really Mean 🏷️ #shorts",
+  "scenes": [
+    {
+      "text": "The first product scanned at a supermarket checkout was a pack of chewing gum, in Ohio, in 1974.",
+      "headline": "FIRST SCAN",
+      "emoji": "🏷️",
+      "stock": "supermarket checkout"
+    },
+    {
+      "text": "A barcode is numbers written as stripes: each digit is a pattern of bars and gaps of different widths.",
+      "headline": "NUMBERS IN STRIPES",
+      "emoji": "🔢",
+      "stock": "barcode close up"
+    },
+    {
+      "text": "The scanner shines light across it. White reflects light, black absorbs it, and the pattern turns back into numbers.",
+      "headline": "LIGHT READS IT",
+      "emoji": "🔦",
+      "stock": "barcode scanner"
+    },
+    {
+      "text": "Most product barcodes have 12 or 13 digits. They identify the company, then the exact product and size.",
+      "headline": "WHO AND WHAT",
+      "emoji": "📦",
+      "stock": "products on shelf"
+    },
+    {
+      "text": "The last digit is a check digit worked out from the others. If a scan is misread, the math fails and it's rejected.",
+      "headline": "CHECK DIGIT",
+      "emoji": "✅",
+      "stock": "cashier scanning"
+    },
+    {
+      "text": "Myth alert: starting digits like 890 for India show where the barcode was registered, not always where the product was made.",
+      "headline": "MYTH ALERT",
+      "emoji": "🧐",
+      "stock": "imported goods"
+    },
+    {
+      "text": "Follow Wonderlooping for more curious stuff.",
+      "headline": "FOLLOW FOR MORE",
+      "emoji": "🔁",
+      "stock": "grocery store aisle"
+    }
+  ],
+  "description": "Barcodes store numbers as bars of different widths that scanners read with light. The digits identify the company and product, and a final check digit catches misreads. The prefix shows where the code was registered, not necessarily where the item was made.\n\nFollow Wonderlooping for curious stuff every day! 🌀",
+  "tags": [
+    "barcode",
+    "technology",
+    "shopping",
+    "how things work",
+    "everyday mysteries",
+    "shorts"
+  ]
+}

@@ -1,0 +1,17 @@
+{
+  "id": "t164",
+  "subject": "how noise-cancelling headphones work",
+  "yt_title": "Noise-Cancelling Headphones Fight Sound With Sound 🎧 #shorts",
+  "scenes": [
+    {"text": "Noise-cancelling headphones don't just block sound. They make more sound to erase it.", "headline": "SOUND VS SOUND", "emoji": "🎧", "stock": "headphones airplane"},
+    {"text": "Sound is a wave of air pressure, rising and falling very fast.", "headline": "SOUND WAVES", "emoji": "🌊", "stock": "sound wave"},
+    {"text": "Tiny microphones on the headphones listen to the noise around you.", "headline": "LISTENING", "emoji": "🎤", "stock": "microphone close up"},
+    {"text": "A chip instantly creates an opposite wave, with a peak wherever the noise has a dip.", "headline": "OPPOSITE WAVE", "emoji": "🔄", "stock": "audio waveform"},
+    {"text": "When the two waves meet, they cancel each other out, and much of the noise disappears.", "headline": "CANCELLED", "emoji": "🔇", "stock": "person relaxing quiet"},
+    {"text": "It works best on steady, low sounds like engine hum. Sudden, high sounds like voices are harder to cancel.", "headline": "LOW HUM", "emoji": "✈️", "stock": "airplane engine"},
+    {"text": "So the soft ear cushions still matter. They block high sounds while the electronics erase the low rumble.", "headline": "TEAM EFFORT", "emoji": "🤝", "stock": "headphones close up"},
+    {"text": "Follow Wonderlooping for more curious stuff.", "headline": "FOLLOW FOR MORE", "emoji": "🔁", "stock": "city commute"}
+  ],
+  "description": "Noise-cancelling headphones use microphones and a chip to create an opposite sound wave that cancels incoming noise. It works best on steady low sounds, while ear cushions block higher sounds.\n\nFollow Wonderlooping for curious stuff every day! 🌀",
+  "tags": ["headphones", "noise cancelling", "technology", "physics", "sound", "shorts"]
+}

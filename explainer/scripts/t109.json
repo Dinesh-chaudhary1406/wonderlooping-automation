@@ -1,0 +1,58 @@
+{
+  "id": "t109",
+  "subject": "how deepfake scams are made",
+  "yt_title": "How Scammers Fake a Face and a Voice 🤖 #shorts",
+  "scenes": [
+    {
+      "text": "In 2024, a worker in Hong Kong sent about 25 million dollars after a video call. Everyone else on that call was fake.",
+      "headline": "ALL FAKE",
+      "emoji": "🎥",
+      "stock": "video call office"
+    },
+    {
+      "text": "That's a deepfake scam. It starts with real photos, videos and voice clips, often taken from social media.",
+      "headline": "REAL CLIPS",
+      "emoji": "📸",
+      "stock": "social media video"
+    },
+    {
+      "text": "AI software studies those clips and learns how a person looks, moves and sounds.",
+      "headline": "AI LEARNS",
+      "emoji": "🤖",
+      "stock": "artificial intelligence"
+    },
+    {
+      "text": "Voice cloning can work from surprisingly short recordings, so a call can sound just like your boss or your child.",
+      "headline": "CLONED VOICE",
+      "emoji": "🎙️",
+      "stock": "microphone voice"
+    },
+    {
+      "text": "Then scammers add pressure: an emergency, a secret deal, money needed right now.",
+      "headline": "RUSH JOB",
+      "emoji": "⏰",
+      "stock": "stressed man phone"
+    },
+    {
+      "text": "The best defence is simple: hang up and call back on a number you know, or agree on a family code word.",
+      "headline": "CODE WORD",
+      "emoji": "🗣️",
+      "stock": "family talking"
+    },
+    {
+      "text": "Follow Wonderlooping for more curious stuff.",
+      "headline": "FOLLOW FOR MORE",
+      "emoji": "🔁",
+      "stock": "digital face"
+    }
+  ],
+  "description": "Deepfake scams use AI trained on real photos, videos and voice clips to impersonate people, then add urgency to rush victims. Calling back on a known number or using a family code word defeats most of them.\n\nFollow Wonderlooping for curious stuff every day! 🌀",
+  "tags": [
+    "deepfake",
+    "ai scam",
+    "cybersecurity",
+    "voice cloning",
+    "online safety",
+    "shorts"
+  ]
+}

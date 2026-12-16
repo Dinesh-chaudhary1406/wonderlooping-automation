@@ -1,0 +1,17 @@
+{
+  "id": "t175",
+  "subject": "how Indian elections are counted",
+  "yt_title": "What Really Happens on Election Counting Day in India 🗳️ #shorts",
+  "scenes": [
+    {"text": "Hundreds of millions of people vote in India, yet results usually come within a day of counting. How?", "headline": "ONE-DAY COUNT", "emoji": "🗳️", "stock": "indian election"},
+    {"text": "Votes are cast on electronic voting machines, or EVMs. After polling, they're sealed and kept in guarded strongrooms.", "headline": "STRONGROOMS", "emoji": "🔒", "stock": "security guard"},
+    {"text": "Candidates' representatives can keep watch, and the seals are checked before counting begins.", "headline": "SEAL CHECK", "emoji": "👀", "stock": "sealed boxes"},
+    {"text": "On counting day, postal ballots are usually counted first, by hand.", "headline": "POSTAL FIRST", "emoji": "✉️", "stock": "counting paper ballots"},
+    {"text": "Then EVM control units go to counting tables in rounds. Officials press a result button, and each candidate's total appears.", "headline": "ROUND BY ROUND", "emoji": "🔢", "stock": "officials counting"},
+    {"text": "Totals are announced after every round, and once counting ends, the Returning Officer declares the result.", "headline": "RESULT DECLARED", "emoji": "📊", "stock": "results board"},
+    {"text": "As a cross-check, paper VVPAT slips from five randomly chosen polling stations in each assembly segment are counted and matched with the machines.", "headline": "PAPER CHECK", "emoji": "🧾", "stock": "paper slips"},
+    {"text": "Follow Wonderlooping for more curious stuff.", "headline": "FOLLOW FOR MORE", "emoji": "🔁", "stock": "indian parliament"}
+  ],
+  "description": "In Indian elections, sealed EVMs are stored in guarded strongrooms and counted in rounds on counting day, usually after postal ballots. VVPAT paper slips from randomly chosen polling stations are matched as a cross-check.\n\nFollow Wonderlooping for curious stuff every day! 🌀",
+  "tags": ["india", "elections", "EVM", "democracy", "civics", "shorts"]
+}

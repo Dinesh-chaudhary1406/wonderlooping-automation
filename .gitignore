@@ -1,0 +1,21 @@
+# secrets: never commit
+uploader/client_secret*.json
+uploader/token.json
+explainer/pixabay_key.txt
+explainer/pexels_key.txt
+*.env
+.env*
+
+# generated media and caches (GBs)
+output/
+explainer/stock_cache/
+data_cache/
+
+# run state and logs (channel-specific)
+logs/
+uploader/uploaded.json
+uploader/stats_history.json
+
+# python
+__pycache__/
+*.pyc

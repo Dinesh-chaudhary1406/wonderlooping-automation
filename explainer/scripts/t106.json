@@ -1,0 +1,64 @@
+{
+  "id": "t106",
+  "subject": "how websites track visitors",
+  "yt_title": "How Websites Follow You Around the Internet 👣 #shorts",
+  "scenes": [
+    {
+      "text": "You looked at shoes once. Now shoe ads follow you everywhere. That's not a coincidence.",
+      "headline": "SHOE STALKER",
+      "emoji": "👟",
+      "stock": "online shopping laptop"
+    },
+    {
+      "text": "Websites save small text files called cookies in your browser. Some are useful, like keeping you logged in.",
+      "headline": "COOKIE FILES",
+      "emoji": "🍪",
+      "stock": "browser on laptop"
+    },
+    {
+      "text": "But many sites also load code from ad companies. Their third-party cookies can recognise you across all those sites.",
+      "headline": "THIRD PARTIES",
+      "emoji": "🕸️",
+      "stock": "web network graphic"
+    },
+    {
+      "text": "Some emails and pages hide invisible one-pixel images. When they load, the sender learns you opened them.",
+      "headline": "TRACKING PIXEL",
+      "emoji": "👁️",
+      "stock": "email inbox"
+    },
+    {
+      "text": "Even without cookies, your screen size, fonts and browser settings can combine into a near-unique fingerprint.",
+      "headline": "BROWSER PRINT",
+      "emoji": "🖥️",
+      "stock": "computer screen code"
+    },
+    {
+      "text": "Together, this builds a profile of your interests that is used to target ads.",
+      "headline": "YOUR PROFILE",
+      "emoji": "📊",
+      "stock": "data analytics screen"
+    },
+    {
+      "text": "To cut it down, reject non-essential cookies, clear them often and use a browser with tracking protection.",
+      "headline": "TAKE CONTROL",
+      "emoji": "🛡️",
+      "stock": "privacy settings phone"
+    },
+    {
+      "text": "Follow Wonderlooping for more curious stuff.",
+      "headline": "FOLLOW FOR MORE",
+      "emoji": "🔁",
+      "stock": "city lights network"
+    }
+  ],
+  "description": "Websites track visitors with cookies, third-party ad code, invisible tracking pixels and browser fingerprinting to build interest profiles. Rejecting non-essential cookies and using tracking protection reduces it.\n\nFollow Wonderlooping for curious stuff every day! 🌀",
+  "tags": [
+    "online tracking",
+    "cookies",
+    "privacy",
+    "internet",
+    "cybersecurity",
+    "shorts"
+  ]
+}

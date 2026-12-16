@@ -1,0 +1,16 @@
+{
+  "id": "t242",
+  "subject": "how ships float despite their weight",
+  "yt_title": "How Do Giant Steel Ships Float? 🚢 #shorts",
+  "scenes": [
+    {"text": "A steel bolt sinks in water. So how does a ship made of thousands of tonnes of steel float?", "headline": "STEEL FLOATS?", "emoji": "🚢", "stock": "cargo ship ocean"},
+    {"text": "The secret is shape. A hull is hollow and mostly full of air, so overall it's far less dense than steel.", "headline": "HOLLOW HULL", "emoji": "⚓", "stock": "ship hull"},
+    {"text": "As a ship settles in, it pushes water out of the way. That's called displacement.", "headline": "PUSH ASIDE", "emoji": "💧", "stock": "ship wake"},
+    {"text": "Over 2,000 years ago, Archimedes realised water pushes up with a force equal to the weight of water pushed aside.", "headline": "ARCHIMEDES", "emoji": "🛁", "stock": "bathtub"},
+    {"text": "So a ship sinks just until the water it displaces weighs as much as the ship. Then it floats.", "headline": "PERFECT BALANCE", "emoji": "⚖️", "stock": "boat floating"},
+    {"text": "Bonus: salty seawater is denser than river water, so ships float a little higher at sea. Hull markings show safe loading limits.", "headline": "LOAD LINES", "emoji": "📏", "stock": "ship hull markings"},
+    {"text": "Follow Wonderlooping for more curious stuff.", "headline": "FOLLOW FOR MORE", "emoji": "🔁", "stock": "harbor port"}
+  ],
+  "description": "Ships float because their hollow hulls displace a weight of water equal to their own weight, as described by Archimedes' principle. They float slightly higher in denser seawater, and load lines mark safe limits.\n\nFollow Wonderlooping for curious stuff every day! 🌀",
+  "tags": ["ships", "archimedes", "physics", "buoyancy", "engineering", "shorts"]
+}

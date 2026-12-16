@@ -1,0 +1,16 @@
+{
+  "id": "t240",
+  "subject": "how recommendation feeds learn preferences",
+  "yt_title": "How Your Feed Learns What You Like 🎯 #shorts",
+  "scenes": [
+    {"text": "Your feed can seem to know you better than your friends do. It's not reading your mind; it's reading your behaviour.", "headline": "IT KNOWS YOU?", "emoji": "🎯", "stock": "phone feed scrolling"},
+    {"text": "Every action is a signal: what you like, share or skip, and especially how long you keep watching.", "headline": "SIGNALS", "emoji": "📡", "stock": "touchscreen"},
+    {"text": "It also compares you with millions of others. People with similar viewing habits enjoyed this, so you might too.", "headline": "PEOPLE LIKE YOU", "emoji": "👥", "stock": "crowd people"},
+    {"text": "Behind the scenes, videos and users become lists of numbers. Ones that sit close together mathematically get matched.", "headline": "NUMBER MATCH", "emoji": "🔢", "stock": "data visualization"},
+    {"text": "It also tests new stuff now and then, to see if your tastes have changed. Your reaction teaches it again.", "headline": "TESTING YOU", "emoji": "🧪", "stock": "experiment"},
+    {"text": "That's why a feed can drift into one topic. The good news: searching, tapping not interested and watching new things retrains it.", "headline": "YOU CAN STEER", "emoji": "🕹️", "stock": "game controller"},
+    {"text": "Follow Wonderlooping for more curious stuff.", "headline": "FOLLOW FOR MORE", "emoji": "🔁", "stock": "abstract data"}
+  ],
+  "description": "Recommendation feeds learn from signals like watch time, likes and skips, and compare you with similar users. You can reshape a feed by searching, marking content as not interested and exploring new topics.\n\nFollow Wonderlooping for curious stuff every day! 🌀",
+  "tags": ["algorithm", "recommendations", "social media", "psychology", "digital habits", "shorts"]
+}

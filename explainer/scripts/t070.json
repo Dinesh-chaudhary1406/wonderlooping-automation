@@ -1,0 +1,16 @@
+{
+  "id": "t070",
+  "subject": "how the world's deepest point was measured",
+  "yt_title": "How We Measured the Deepest Point on Earth 🌊 #shorts",
+  "scenes": [
+    {"text": "How do you measure an ocean trench nearly eleven kilometres deep? Not with a ruler.", "headline": "11 KM DOWN", "emoji": "🌊", "stock": "deep ocean"},
+    {"text": "In 1875, HMS Challenger lowered a weighted rope in the western Pacific. It ran out over eight kilometres before touching bottom.", "headline": "ROPE AND WEIGHT", "emoji": "⚓", "stock": "old ship rope"},
+    {"text": "Later, ships used sound. Send a ping down, time the echo, and calculate the depth.", "headline": "ECHO PING", "emoji": "🔊", "stock": "sonar screen"},
+    {"text": "In 1951, another ship named Challenger used echoes to find the deepest known spot: the Challenger Deep in the Mariana Trench.", "headline": "CHALLENGER DEEP", "emoji": "📡", "stock": "research ship ocean"},
+    {"text": "Sound speed shifts with temperature, salt and pressure, so scientists correct for it. Modern surveys say nearly eleven kilometres.", "headline": "FINE TUNING", "emoji": "🎯", "stock": "underwater blue"},
+    {"text": "In 1960, the submersible Trieste carried two men to the bottom. Mount Everest could fit inside with about two kilometres to spare.", "headline": "EVEREST FITS", "emoji": "🏔️", "stock": "mount everest"},
+    {"text": "Follow Wonderlooping for more curious stuff.", "headline": "FOLLOW FOR MORE", "emoji": "🔁", "stock": "ocean waves"}
+  ],
+  "description": "The Challenger Deep in the Mariana Trench was first probed with weighted ropes, then measured more precisely with sonar echoes corrected for sound speed. It is nearly 11 km deep, deeper than Everest is tall.\n\nFollow Wonderlooping for curious stuff every day! 🌀",
+  "tags": ["mariana trench", "ocean", "challenger deep", "geography", "science", "shorts"]
+}

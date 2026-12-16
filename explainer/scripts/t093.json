@@ -1,0 +1,16 @@
+{
+  "id": "t093",
+  "subject": "how facial recognition works",
+  "yt_title": "How Your Phone Knows It's Your Face 🔓 #shorts",
+  "scenes": [
+    {"text": "Some phones recognise your face in a split second, even in the dark. But they don't see you the way a person does.", "headline": "FACE UNLOCK", "emoji": "🔓", "stock": "face unlock phone"},
+    {"text": "First, find the face: software scans for face-like patterns, like two eyes above a nose.", "headline": "FIND THE FACE", "emoji": "🔍", "stock": "camera lens"},
+    {"text": "Next, it maps key points like eye corners and the nose tip, and straightens the face.", "headline": "MAP THE POINTS", "emoji": "📍", "stock": "face scan technology"},
+    {"text": "Then a neural network turns it into a list of numbers, a faceprint, and compares it with the stored one.", "headline": "FACEPRINT", "emoji": "🔢", "stock": "digital data"},
+    {"text": "Some phones also project thousands of infrared dots to map your face in 3D, so a photo can't fool them.", "headline": "3D DOTS", "emoji": "💡", "stock": "infrared light"},
+    {"text": "It isn't perfect. Lighting, angles and training data affect accuracy, and tests found some systems less accurate for certain groups.", "headline": "NOT PERFECT", "emoji": "⚖️", "stock": "crowd street"},
+    {"text": "Follow Wonderlooping for more curious stuff.", "headline": "FOLLOW FOR MORE", "emoji": "🔁", "stock": "smartphone technology"}
+  ],
+  "description": "Facial recognition detects a face, maps key points, converts it into a numerical faceprint and compares it to stored ones. Some phones add infrared depth sensing; accuracy can vary with conditions and across groups.\n\nFollow Wonderlooping for curious stuff every day! 🌀",
+  "tags": ["facial recognition", "ai", "technology", "smartphone", "privacy", "shorts"]
+}

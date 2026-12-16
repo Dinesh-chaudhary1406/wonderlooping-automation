@@ -1,0 +1,16 @@
+{
+  "id": "t216",
+  "subject": "how the Monty Hall problem works",
+  "yt_title": "The Monty Hall Problem: Should You Switch Doors? 🚪 #shorts",
+  "scenes": [
+    {"text": "Three doors. Behind one is a car, behind the others, goats. Most people make the wrong choice in this game.", "headline": "PICK A DOOR", "emoji": "🚪", "stock": "three doors"},
+    {"text": "You pick door one. The host, who knows where the car is, always opens another door to show a goat.", "headline": "HOST KNOWS", "emoji": "🐐", "stock": "goat"},
+    {"text": "Then he asks: stick with your door, or switch to the last one? It feels like fifty-fifty. It isn't.", "headline": "STICK OR SWITCH", "emoji": "🤔", "stock": "game show"},
+    {"text": "Your first pick had a one-in-three chance of being the car. Nothing the host does changes that.", "headline": "1 IN 3", "emoji": "🎯", "stock": "dice"},
+    {"text": "So two times out of three, the car is behind the other two doors, and the host just removed the losing one for you.", "headline": "2 IN 3", "emoji": "👉", "stock": "host pointing"},
+    {"text": "Switching wins two thirds of the time. Picture a hundred doors with ninety-eight goats revealed. You'd switch instantly.", "headline": "ALWAYS SWITCH", "emoji": "🚗", "stock": "sports car"},
+    {"text": "Follow Wonderlooping for more curious stuff.", "headline": "FOLLOW FOR MORE", "emoji": "🔁", "stock": "question marks"}
+  ],
+  "description": "In the Monty Hall problem, the host knowingly reveals a goat, so switching wins 2/3 of the time while sticking wins only 1/3. Your first pick's 1-in-3 chance never changes.\n\nFollow Wonderlooping for curious stuff every day! 🌀",
+  "tags": ["monty hall", "probability", "math puzzle", "brain teaser", "mathematics", "shorts"]
+}

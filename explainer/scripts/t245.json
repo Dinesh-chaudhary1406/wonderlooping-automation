@@ -1,0 +1,16 @@
+{
+  "id": "t245",
+  "subject": "why runways have numbered markings",
+  "yt_title": "What the Giant Numbers on Runways Mean 🛬 #shorts",
+  "scenes": [
+    {"text": "Those giant numbers painted on runways aren't random. They're a compass written on the ground.", "headline": "GIANT NUMBERS", "emoji": "🛬", "stock": "airport runway"},
+    {"text": "A runway's number is usually its magnetic compass direction, divided by ten and rounded. A runway pointing east, at 90 degrees, is runway 09.", "headline": "COMPASS CODE", "emoji": "🧭", "stock": "compass"},
+    {"text": "Every runway has two ends, facing opposite ways. So the other end points west, at 270 degrees. That's runway 27.", "headline": "TWO ENDS", "emoji": "🔄", "stock": "runway aerial"},
+    {"text": "That's why the two numbers on the same runway always differ by eighteen.", "headline": "ALWAYS 18", "emoji": "🔢", "stock": "airplane landing"},
+    {"text": "Airports with parallel runways add letters: L for left, R for right, and C for centre.", "headline": "LEFT & RIGHT", "emoji": "↔️", "stock": "airport aerial"},
+    {"text": "And here's the twist: Earth's magnetic north slowly drifts. So airports sometimes have to repaint runways with new numbers.", "headline": "NORTH DRIFTS", "emoji": "🧲", "stock": "earth magnetic field"},
+    {"text": "Follow Wonderlooping for more curious stuff.", "headline": "FOLLOW FOR MORE", "emoji": "🔁", "stock": "plane takeoff sunset"}
+  ],
+  "description": "Runway numbers show the runway's magnetic heading divided by ten, so opposite ends differ by 18. Parallel runways get L, C or R, and runways are sometimes renumbered as magnetic north drifts.\n\nFollow Wonderlooping for curious stuff every day! 🌀",
+  "tags": ["runways", "aviation", "airports", "compass", "transport", "shorts"]
+}

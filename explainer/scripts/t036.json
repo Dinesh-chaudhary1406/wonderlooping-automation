@@ -1,0 +1,17 @@
+{
+  "id": "t036",
+  "subject": "how lasers work",
+  "yt_title": "What Makes Laser Light So Different? 🔴 #shorts",
+  "scenes": [
+    {"text": "A laser pointer and a light bulb both make light. So why is laser light so different?", "headline": "SPECIAL LIGHT", "emoji": "✨", "stock": "laser beam"},
+    {"text": "Laser stands for light amplification by stimulated emission of radiation.", "headline": "THE NAME", "emoji": "🔤", "stock": "laboratory laser"},
+    {"text": "Inside, atoms are pumped with energy. When light passes an excited atom, it can trigger an identical copy.", "headline": "LIGHT COPIES", "emoji": "⚛️", "stock": "glowing atoms"},
+    {"text": "Mirrors at each end bounce the light back and forth, multiplying it over and over.", "headline": "MIRROR BOUNCE", "emoji": "🪞", "stock": "mirrors light"},
+    {"text": "One mirror lets a little light escape. That's the beam.", "headline": "THE BEAM", "emoji": "🔴", "stock": "red laser beam"},
+    {"text": "Laser light is one pure colour, with its waves in step, so it stays in a tight beam.", "headline": "IN STEP", "emoji": "🎯", "stock": "green laser"},
+    {"text": "The idea came from Einstein in 1917, but the first working laser wasn't built until 1960. Now lasers are in barcode scanners and internet cables.", "headline": "FROM EINSTEIN", "emoji": "🌐", "stock": "fiber optic cables"},
+    {"text": "Follow Wonderlooping for more curious stuff.", "headline": "FOLLOW FOR MORE", "emoji": "🔁", "stock": "laser light show"}
+  ],
+  "description": "Lasers work by stimulated emission: excited atoms release identical copies of light, which mirrors amplify into a narrow beam of one colour. Einstein described the idea in 1917, and the first laser was built in 1960.\n\nFollow Wonderlooping for curious stuff every day! 🌀",
+  "tags": ["lasers", "physics", "light", "technology", "science", "shorts"]
+}

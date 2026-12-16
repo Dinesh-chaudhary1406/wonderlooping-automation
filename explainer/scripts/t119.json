@@ -1,0 +1,58 @@
+{
+  "id": "t119",
+  "subject": "why some plugs have three pins",
+  "yt_title": "Why Some Plugs Have a Third Pin 🔌 #shorts",
+  "scenes": [
+    {
+      "text": "That third pin on a plug normally carries no electricity at all. Yet it might save your life.",
+      "headline": "THE EXTRA PIN",
+      "emoji": "🔌",
+      "stock": "electric plug socket"
+    },
+    {
+      "text": "Two pins do the work: live brings electricity in, and neutral completes the circuit back.",
+      "headline": "LIVE & NEUTRAL",
+      "emoji": "⚡",
+      "stock": "electrical wires"
+    },
+    {
+      "text": "The third is the earth pin. It's connected to the metal body of appliances like irons, fridges and washing machines.",
+      "headline": "EARTH PIN",
+      "emoji": "🌍",
+      "stock": "washing machine"
+    },
+    {
+      "text": "If a wire comes loose and touches that metal case, the case could become live. Touch it, and current could flow through you.",
+      "headline": "HIDDEN DANGER",
+      "emoji": "⚠️",
+      "stock": "electrician repair"
+    },
+    {
+      "text": "With an earth, the current rushes down the earth wire instead, and a fuse or circuit breaker cuts the power.",
+      "headline": "SAFE PATH",
+      "emoji": "🛤️",
+      "stock": "circuit breaker"
+    },
+    {
+      "text": "In India's plugs, the earth pin is longer and thicker, so it connects first and disconnects last.",
+      "headline": "FIRST IN",
+      "emoji": "📏",
+      "stock": "three pin plug"
+    },
+    {
+      "text": "Follow Wonderlooping for more curious stuff.",
+      "headline": "FOLLOW FOR MORE",
+      "emoji": "🔁",
+      "stock": "home wiring lights"
+    }
+  ],
+  "description": "The third pin on a plug is the earth, connected to an appliance's metal body. If a fault makes the case live, current flows to earth and trips a fuse or breaker instead of passing through you.\n\nFollow Wonderlooping for curious stuff every day! 🌀",
+  "tags": [
+    "electricity",
+    "plugs",
+    "safety",
+    "earthing",
+    "how things work",
+    "shorts"
+  ]
+}

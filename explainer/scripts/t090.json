@@ -1,0 +1,16 @@
+{
+  "id": "t090",
+  "subject": "how a startup tests an idea",
+  "yt_title": "How Smart Startups Test Ideas Before Building 🚀 #shorts",
+  "scenes": [
+    {"text": "One of the most common reasons startups fail is building something nobody wants. So smart founders test before they build.", "headline": "NOBODY WANTS IT", "emoji": "🤷", "stock": "empty shop"},
+    {"text": "Step one: talk to potential customers. Don't ask 'would you buy this?' Ask about real problems they face today.", "headline": "TALK FIRST", "emoji": "🗣️", "stock": "people talking cafe"},
+    {"text": "Step two: a smoke test. Put up a simple webpage describing the product and see how many people sign up.", "headline": "SMOKE TEST", "emoji": "💨", "stock": "website on laptop"},
+    {"text": "Dropbox famously shared a short demo video before most people could use it, and its waiting list jumped dramatically.", "headline": "DEMO VIDEO", "emoji": "🎬", "stock": "video recording"},
+    {"text": "Step three: a minimum viable product, the simplest version that solves the core problem, even if it's rough.", "headline": "BUILD AN MVP", "emoji": "🧱", "stock": "prototype building"},
+    {"text": "The goal isn't to prove you're right. It's to find out quickly and cheaply if you're wrong.", "headline": "LEARN FAST", "emoji": "⚡", "stock": "startup team"},
+    {"text": "Follow Wonderlooping for more curious stuff.", "headline": "FOLLOW FOR MORE", "emoji": "🔁", "stock": "startup office"}
+  ],
+  "description": "Startups test ideas through customer conversations, smoke-test landing pages and minimum viable products before investing heavily. Dropbox's early demo video is a well-known example.\n\nFollow Wonderlooping for curious stuff every day! 🌀",
+  "tags": ["startups", "entrepreneurship", "mvp", "business", "lean startup", "shorts"]
+}

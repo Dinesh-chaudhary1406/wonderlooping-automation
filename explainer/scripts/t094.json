@@ -1,0 +1,16 @@
+{
+  "id": "t094",
+  "subject": "what happens when you scan a QR code",
+  "yt_title": "What Your Phone Sees in a QR Code 📷 #shorts",
+  "scenes": [
+    {"text": "Scanning a QR code takes a blink. Here's what your phone does in that blink.", "headline": "IN A BLINK", "emoji": "📷", "stock": "scanning qr code"},
+    {"text": "QR codes were invented in Japan in 1994, to track car parts in factories.", "headline": "CAR PARTS", "emoji": "🚗", "stock": "car factory"},
+    {"text": "Your camera first spots the three big corner squares, which show where the code is and which way up.", "headline": "3 CORNERS", "emoji": "🔲", "stock": "qr code close up"},
+    {"text": "Each tiny square is a bit, a one or zero. The phone decodes the grid into text, often a web link.", "headline": "ONES AND ZEROS", "emoji": "🔢", "stock": "binary code"},
+    {"text": "Backup data is built in, so some codes still work with up to about thirty percent damaged.", "headline": "BUILT-IN BACKUP", "emoji": "🩹", "stock": "torn paper"},
+    {"text": "That's why scammers love them: a sticker can hide a fake link. Check the address or payee before you pay.", "headline": "CHECK FIRST", "emoji": "⚠️", "stock": "phone security"},
+    {"text": "Follow Wonderlooping for more curious stuff.", "headline": "FOLLOW FOR MORE", "emoji": "🔁", "stock": "qr code phone"}
+  ],
+  "description": "QR codes, invented by Denso Wave in Japan in 1994, use corner finder squares, a grid of bits and built-in error correction. Because a code can hide any link, check the address or payee before acting.\n\nFollow Wonderlooping for curious stuff every day! 🌀",
+  "tags": ["qr code", "technology", "how things work", "cyber safety", "smartphone", "shorts"]
+}

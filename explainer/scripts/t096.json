@@ -1,0 +1,16 @@
+{
+  "id": "t096",
+  "subject": "how GPS finds your location",
+  "yt_title": "Your Phone's GPS Never Talks to Space 🛰️ #shorts",
+  "scenes": [
+    {"text": "Your phone's GPS never sends a signal to space. It only listens. So how does it know where you are?", "headline": "ONLY LISTENING", "emoji": "🛰️", "stock": "satellite orbit"},
+    {"text": "About thirty GPS satellites circle roughly twenty thousand kilometres up, each carrying extremely precise atomic clocks.", "headline": "ATOMIC CLOCKS", "emoji": "⏱️", "stock": "earth from space"},
+    {"text": "Each satellite constantly broadcasts its position and the exact time the signal left.", "headline": "TIME SIGNAL", "emoji": "📡", "stock": "satellite dish"},
+    {"text": "Your phone notes when each signal arrives. Radio travels at the speed of light, so the tiny delay reveals the distance.", "headline": "DELAY = DISTANCE", "emoji": "📏", "stock": "light speed"},
+    {"text": "With distances to at least four satellites, the phone finds the one point where they agree, and corrects its own clock too.", "headline": "FOUR SATELLITES", "emoji": "📍", "stock": "map navigation phone"},
+    {"text": "Timing must be incredibly precise. Even Einstein's relativity matters. Without correcting for it, GPS errors would grow by around ten kilometres a day.", "headline": "EINSTEIN INSIDE", "emoji": "🤯", "stock": "space stars"},
+    {"text": "Follow Wonderlooping for more curious stuff.", "headline": "FOLLOW FOR MORE", "emoji": "🔁", "stock": "city map navigation"}
+  ],
+  "description": "GPS receivers only listen: they time signals from at least four satellites carrying atomic clocks to calculate position. Satellite clocks must be corrected for relativity, or errors would build by roughly 10 km a day.\n\nFollow Wonderlooping for curious stuff every day! 🌀",
+  "tags": ["gps", "satellites", "technology", "physics", "relativity", "shorts"]
+}

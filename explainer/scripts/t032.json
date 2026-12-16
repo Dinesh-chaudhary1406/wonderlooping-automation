@@ -1,0 +1,17 @@
+{
+  "id": "t032",
+  "subject": "how magnets work",
+  "yt_title": "The Secret of Magnets Is Inside Every Atom 🧲 #shorts",
+  "scenes": [
+    {"text": "A fridge magnet clings with no glue and no strings. The secret is inside every atom.", "headline": "INVISIBLE GRIP", "emoji": "🧲", "stock": "fridge magnets"},
+    {"text": "Electrons act like tiny magnets themselves, because of a property called spin.", "headline": "ELECTRON SPIN", "emoji": "⚛️", "stock": "atom animation"},
+    {"text": "In most materials these tiny magnets point in random directions and cancel out.", "headline": "CANCELLED OUT", "emoji": "🎲", "stock": "random particles"},
+    {"text": "In iron, they line up in regions called domains. When the domains point the same way, you get a magnet.", "headline": "LINED UP", "emoji": "📏", "stock": "iron filings magnet"},
+    {"text": "Every magnet has a north and south pole. Opposites attract, and like poles push apart.", "headline": "OPPOSITES", "emoji": "➕", "stock": "magnets attracting"},
+    {"text": "Cut a magnet in half, and you don't get separate poles. You get two smaller magnets, each with both.", "headline": "CUT IN HALF", "emoji": "✂️", "stock": "bar magnet"},
+    {"text": "And Earth itself acts like a giant magnet, which is why a compass needle points north.", "headline": "GIANT MAGNET", "emoji": "🧭", "stock": "compass needle"},
+    {"text": "Follow Wonderlooping for more curious stuff.", "headline": "FOLLOW FOR MORE", "emoji": "🔁", "stock": "earth from space"}
+  ],
+  "description": "Magnetism comes from electrons, which behave like tiny magnets. In materials like iron they line up in domains, and when those domains align you get a magnet with north and south poles.\n\nFollow Wonderlooping for curious stuff every day! 🌀",
+  "tags": ["magnets", "physics", "science", "electromagnetism", "earth", "shorts"]
+}

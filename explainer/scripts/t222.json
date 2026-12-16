@@ -1,0 +1,16 @@
+{
+  "id": "t222",
+  "subject": "what quantum internet might enable",
+  "yt_title": "What Could a Quantum Internet Actually Do? ⚛️ #shorts",
+  "scenes": [
+    {"text": "A quantum internet won't make your videos load faster. So why are scientists so excited about it?", "headline": "NOT FASTER?", "emoji": "🐢", "stock": "fiber optic"},
+    {"text": "Today's internet sends bits, ones and zeros. A quantum internet would send qubits, often carried by single particles of light.", "headline": "QUBITS", "emoji": "💡", "stock": "light particles"},
+    {"text": "Qubits are fragile. If someone measures one, it changes. So a spy trying to eavesdrop leaves a trace.", "headline": "SPY ALARM", "emoji": "🕵️", "stock": "security camera"},
+    {"text": "That already works for sharing secret keys. China has tested it using a satellite, and short networks exist in several countries.", "headline": "WORKS TODAY", "emoji": "✅", "stock": "satellite space"},
+    {"text": "The bigger dream is linking quantum computers through a strange connection called entanglement, so they can tackle huge problems together.", "headline": "BIG DREAM", "emoji": "🌐", "stock": "data center"},
+    {"text": "But quantum signals can't simply be boosted like normal ones, so long-distance versions need technology that's still being researched.", "headline": "STILL EARLY", "emoji": "🔬", "stock": "laboratory research"},
+    {"text": "Follow Wonderlooping for more curious stuff.", "headline": "FOLLOW FOR MORE", "emoji": "🔁", "stock": "network lights"}
+  ],
+  "description": "A quantum internet would send qubits, making eavesdropping detectable. Quantum key sharing already works over limited distances, while a large network linking quantum computers is still a research goal.\n\nFollow Wonderlooping for curious stuff every day! 🌀",
+  "tags": ["quantum internet", "quantum", "future tech", "cybersecurity", "science", "shorts"]
+}

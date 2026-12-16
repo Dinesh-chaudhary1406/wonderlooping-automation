@@ -1,0 +1,17 @@
+{
+  "id": "t168",
+  "subject": "how solar panels generate electricity",
+  "yt_title": "How Sunlight Becomes Electricity in a Solar Panel ☀️ #shorts",
+  "scenes": [
+    {"text": "A solar panel has no moving parts, yet it turns sunlight straight into electricity.", "headline": "NO MOVING PARTS", "emoji": "☀️", "stock": "solar panels roof"},
+    {"text": "Each panel is made of cells, usually thin slices of silicon, the same material used in computer chips.", "headline": "SILICON CELLS", "emoji": "💻", "stock": "solar cell close up"},
+    {"text": "The silicon has two layers, treated so one has extra electrons and the other has room for more.", "headline": "TWO LAYERS", "emoji": "🥪", "stock": "silicon wafer"},
+    {"text": "Where the layers meet, a built-in electric field forms, like a one-way slope.", "headline": "ONE-WAY ZONE", "emoji": "➡️", "stock": "solar panel macro"},
+    {"text": "Sunlight comes in tiny packets of energy called photons. When they hit the silicon, they knock electrons loose.", "headline": "PHOTON HIT", "emoji": "✨", "stock": "sun rays"},
+    {"text": "The field pushes those electrons one way through a wire. Moving electrons are electric current.", "headline": "CURRENT FLOWS", "emoji": "⚡", "stock": "electric wires"},
+    {"text": "Typical panels turn about one fifth of the sunlight into electricity, and an inverter converts it into the kind your home uses.", "headline": "ONE FIFTH", "emoji": "🏠", "stock": "house solar roof"},
+    {"text": "Follow Wonderlooping for more curious stuff.", "headline": "FOLLOW FOR MORE", "emoji": "🔁", "stock": "solar farm"}
+  ],
+  "description": "Solar cells use two layers of treated silicon that create an electric field. Photons knock electrons loose, the field drives them as current, and an inverter converts it for home use. Typical panels are around 20% efficient.\n\nFollow Wonderlooping for curious stuff every day! 🌀",
+  "tags": ["solar panels", "renewable energy", "electricity", "physics", "engineering", "shorts"]
+}

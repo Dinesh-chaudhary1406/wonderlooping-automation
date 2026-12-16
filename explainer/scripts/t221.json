@@ -1,0 +1,16 @@
+{
+  "id": "t221",
+  "subject": "how fusion energy could work",
+  "yt_title": "Can We Build a Mini Sun on Earth? Fusion Explained ☀️ #shorts",
+  "scenes": [
+    {"text": "The Sun has been powered by the same process for billions of years. Scientists want a tiny version on Earth.", "headline": "MINI SUN", "emoji": "☀️", "stock": "sun surface"},
+    {"text": "It's called fusion. Squeeze light atoms like hydrogen together hard enough and they merge into helium, releasing huge energy.", "headline": "FUSION", "emoji": "⚛️", "stock": "atoms animation"},
+    {"text": "The catch: the fuel must be heated above 100 million degrees Celsius, hotter than the Sun's core.", "headline": "100 MILLION °C", "emoji": "🔥", "stock": "fire flames"},
+    {"text": "No wall can touch that, so machines called tokamaks use powerful magnets to hold the hot plasma in place.", "headline": "MAGNET CAGE", "emoji": "🧲", "stock": "magnetic field"},
+    {"text": "In 2022, a US lab using giant lasers got more energy out of a fuel pellet than the lasers put in.", "headline": "LASER RECORD", "emoji": "🔦", "stock": "laser beam"},
+    {"text": "But the facility used far more power overall. Fusion power plants don't exist yet, though many teams are working on it.", "headline": "NOT YET", "emoji": "⏳", "stock": "power plant"},
+    {"text": "Follow Wonderlooping for more curious stuff.", "headline": "FOLLOW FOR MORE", "emoji": "🔁", "stock": "plasma glow"}
+  ],
+  "description": "Fusion joins light atoms to release energy, like in the Sun, but needs fuel hotter than 100 million degrees. A 2022 US laser experiment produced more fusion energy than the lasers delivered, but no fusion power plant exists yet.\n\nFollow Wonderlooping for curious stuff every day! 🌀",
+  "tags": ["fusion energy", "future tech", "physics", "clean energy", "science", "shorts"]
+}

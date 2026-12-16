@@ -1,0 +1,251 @@
+id,category,subject
+t001,Psychology & human behaviour,why people procrastinate
+t002,Psychology & human behaviour,the bystander effect
+t003,Psychology & human behaviour,confirmation bias
+t004,Psychology & human behaviour,the spotlight effect
+t005,Psychology & human behaviour,why we mirror others
+t006,Psychology & human behaviour,the placebo effect
+t007,Psychology & human behaviour,why habits are hard to break
+t008,Psychology & human behaviour,decision fatigue
+t009,Psychology & human behaviour,the sunk cost fallacy
+t010,Psychology & human behaviour,why silence feels awkward
+t011,Brain & memory,how memories are formed
+t012,Brain & memory,why déjà vu happens
+t013,Brain & memory,how sleep affects memory
+t014,Brain & memory,why songs get stuck in your head
+t015,Brain & memory,how attention works
+t016,Brain & memory,why we forget names
+t017,Brain & memory,the science of dreams
+t018,Brain & memory,how the brain learns skills
+t019,Brain & memory,what multitasking does to the brain
+t020,Brain & memory,how stress affects thinking
+t021,Human body,why fingerprints are unique
+t022,Human body,why we get hiccups
+t023,Human body,how goosebumps work
+t024,Human body,why we yawn
+t025,Human body,how the immune system remembers germs
+t026,Human body,why your voice sounds different in recordings
+t027,Human body,how balance works
+t028,Human body,why wounds heal
+t029,Human body,how the body regulates temperature
+t030,Human body,why muscles get sore
+t031,Science & physics,why the sky looks blue
+t032,Science & physics,how magnets work
+t033,Science & physics,why ice is slippery
+t034,Science & physics,how sound travels
+t035,Science & physics,why metal feels colder than wood
+t036,Science & physics,how lasers work
+t037,Science & physics,why bubbles are round
+t038,Science & physics,how static electricity builds up
+t039,Science & physics,why lightning zigzags
+t040,Science & physics,how superconductors work
+t041,Space & astronomy,what would happen near a black hole
+t042,Space & astronomy,why the Moon has phases
+t043,Space & astronomy,how astronauts sleep in space
+t044,Space & astronomy,why Mars looks red
+t045,Space & astronomy,how we find exoplanets
+t046,Space & astronomy,what causes a solar eclipse
+t047,Space & astronomy,why stars twinkle
+t048,Space & astronomy,how far Voyager has travelled
+t049,Space & astronomy,what a neutron star is
+t050,Space & astronomy,could humans live on Europa
+t051,History & ancient worlds,how ancient people measured time
+t052,History & ancient worlds,why the Library of Alexandria matters
+t053,History & ancient worlds,how the Silk Road changed trade
+t054,History & ancient worlds,the engineering of Roman roads
+t055,History & ancient worlds,how ancient ships navigated
+t056,History & ancient worlds,why the Indus Valley cities were advanced
+t057,History & ancient worlds,how the printing press changed society
+t058,History & ancient worlds,the mystery of the Antikythera mechanism
+t059,History & ancient worlds,how medieval castles defended themselves
+t060,History & ancient worlds,how maps changed exploration
+t061,Geography & Earth,why some countries have unusual borders
+t062,Geography & Earth,how islands are formed
+t063,Geography & Earth,why deserts can get cold at night
+t064,Geography & Earth,how rivers change course
+t065,Geography & Earth,why earthquakes cluster around plate boundaries
+t066,Geography & Earth,how fjords form
+t067,Geography & Earth,why some lakes are pink
+t068,Geography & Earth,how the equator affects climate
+t069,Geography & Earth,why time zones are irregular
+t070,Geography & Earth,how the world's deepest point was measured
+t071,Money & personal finance,how compound interest grows
+t072,Money & personal finance,why inflation makes money feel smaller
+t073,Money & personal finance,how credit scores work
+t074,Money & personal finance,what a bank actually does with deposits
+t075,Money & personal finance,why minimum payments are costly
+t076,Money & personal finance,how UPI transactions work
+t077,Money & personal finance,how exchange rates move
+t078,Money & personal finance,what an index fund is
+t079,Money & personal finance,how insurance pools risk
+t080,Money & personal finance,how to spot a financial scam
+t081,Business & brands,how supermarkets influence what you buy
+t082,Business & brands,why airlines overbook flights
+t083,Business & brands,how free apps make money
+t084,Business & brands,why companies use subscriptions
+t085,Business & brands,how loyalty points are funded
+t086,Business & brands,how a product gets priced
+t087,Business & brands,why some brands use identical colours
+t088,Business & brands,how food delivery platforms earn
+t089,Business & brands,what makes a business model scalable
+t090,Business & brands,how a startup tests an idea
+t091,AI & technology,how large language models predict text
+t092,AI & technology,what a neural network learns
+t093,AI & technology,how facial recognition works
+t094,AI & technology,what happens when you scan a QR code
+t095,AI & technology,how recommendation algorithms shape feeds
+t096,AI & technology,how GPS finds your location
+t097,AI & technology,what cloud computing actually means
+t098,AI & technology,how voice assistants recognise speech
+t099,AI & technology,what a digital twin is
+t100,AI & technology,how robots learn to grasp objects
+t101,Cybersecurity & internet,how phishing tricks people
+t102,Cybersecurity & internet,what happens after a password leak
+t103,Cybersecurity & internet,why public Wi-Fi can be risky
+t104,Cybersecurity & internet,how two-factor authentication protects accounts
+t105,Cybersecurity & internet,what a VPN does and does not hide
+t106,Cybersecurity & internet,how websites track visitors
+t107,Cybersecurity & internet,how end-to-end encryption works
+t108,Cybersecurity & internet,how SIM-swapping scams happen
+t109,Cybersecurity & internet,how deepfake scams are made
+t110,Cybersecurity & internet,how to check whether a link is suspicious
+t111,Everyday mysteries,why airplane windows have tiny holes
+t112,Everyday mysteries,why escalators have brushes
+t113,Everyday mysteries,why keyboards are not alphabetical
+t114,Everyday mysteries,why bottle caps have ridges
+t115,Everyday mysteries,why mirrors reverse left and right
+t116,Everyday mysteries,why airplane food tastes different
+t117,Everyday mysteries,why lift doors have sensors
+t118,Everyday mysteries,why traffic lights use red yellow and green
+t119,Everyday mysteries,why some plugs have three pins
+t120,Everyday mysteries,why barcodes have different patterns
+t121,Language & communication,why English spelling is irregular
+t122,Language & communication,how slang spreads
+t123,Language & communication,why accents change across regions
+t124,Language & communication,how emojis change a message
+t125,Language & communication,why some words are hard to translate
+t126,Language & communication,how sign languages express grammar
+t127,Language & communication,why humans use metaphors
+t128,Language & communication,how new words enter dictionaries
+t129,Language & communication,why names are pronounced differently
+t130,Language & communication,how body language can be misread
+t131,Animals & biology,how octopuses camouflage
+t132,Animals & biology,why cats purr
+t133,Animals & biology,how bees communicate food locations
+t134,Animals & biology,why flamingos are pink
+t135,Animals & biology,how migratory birds navigate
+t136,Animals & biology,how bats use echolocation
+t137,Animals & biology,why axolotls regenerate limbs
+t138,Animals & biology,how ants organise colonies
+t139,Animals & biology,why dogs tilt their heads
+t140,Animals & biology,how whales communicate over distance
+t141,Nature & environment,how forests create rainfall
+t142,Nature & environment,why coral reefs support so much life
+t143,Nature & environment,how mangroves protect coastlines
+t144,Nature & environment,what causes bioluminescence
+t145,Nature & environment,how soil stores carbon
+t146,Nature & environment,why pollinators matter to food
+t147,Nature & environment,how wildfires can help ecosystems
+t148,Nature & environment,how glaciers shape landscapes
+t149,Nature & environment,what microplastics are
+t150,Nature & environment,how wetlands reduce flooding
+t151,Food science,why onions make you cry
+t152,Food science,how bread rises
+t153,Food science,why chilli feels hot
+t154,Food science,how fermentation changes food
+t155,Food science,why chocolate melts in your mouth
+t156,Food science,how coffee roasting changes flavour
+t157,Food science,why apples turn brown
+t158,Food science,how pressure cookers cook faster
+t159,Food science,what makes popcorn pop
+t160,Food science,why some foods taste better toasted
+t161,Inventions & engineering,how the shipping container changed trade
+t162,Inventions & engineering,how elevators made skyscrapers possible
+t163,Inventions & engineering,how bridges handle heavy loads
+t164,Inventions & engineering,how noise-cancelling headphones work
+t165,Inventions & engineering,how touchscreen displays detect fingers
+t166,Inventions & engineering,how water filters remove impurities
+t167,Inventions & engineering,how electric motors turn energy into motion
+t168,Inventions & engineering,how solar panels generate electricity
+t169,Inventions & engineering,how 3D printers build objects
+t170,Inventions & engineering,how bullet trains reduce friction and drag
+t171,India: facts & systems,how India's Constitution was drafted
+t172,India: facts & systems,how the Indian railway network is coordinated
+t173,India: facts & systems,how the monsoon reaches different parts of India
+t174,India: facts & systems,how the rupee symbol was designed
+t175,India: facts & systems,how Indian elections are counted
+t176,India: facts & systems,how ISRO launches satellites
+t177,India: facts & systems,why Indian standard time uses one time zone
+t178,India: facts & systems,how the Aadhaar system is designed
+t179,India: facts & systems,how the Green Revolution changed Indian farming
+t180,India: facts & systems,how Indian classical instruments produce sound
+t181,"Law, civics & society",what due process means
+t182,"Law, civics & society",how a bill becomes a law in India
+t183,"Law, civics & society",why traffic rules differ by country
+t184,"Law, civics & society",how consumer courts work in India
+t185,"Law, civics & society",what freedom of information laws do
+t186,"Law, civics & society",how a jury system works
+t187,"Law, civics & society",why countries collect census data
+t188,"Law, civics & society",how local governments fund public services
+t189,"Law, civics & society",what a conflict of interest means
+t190,"Law, civics & society",how intellectual property protects inventions
+t191,Productivity & learning,how spaced repetition improves recall
+t192,Productivity & learning,why active recall beats rereading
+t193,Productivity & learning,how to build a study routine
+t194,Productivity & learning,how to take useful notes
+t195,Productivity & learning,why small goals improve consistency
+t196,Productivity & learning,how the Pomodoro technique works
+t197,Productivity & learning,how to learn from mistakes
+t198,Productivity & learning,how to reduce digital distractions
+t199,Productivity & learning,how to practise a skill deliberately
+t200,Productivity & learning,how to make information easier to remember
+t201,Myths & fact checks,whether humans use only ten percent of the brain
+t202,Myths & fact checks,whether lightning never strikes the same place twice
+t203,Myths & fact checks,whether goldfish have a three-second memory
+t204,Myths & fact checks,whether sugar makes every child hyperactive
+t205,Myths & fact checks,whether shaving makes hair grow thicker
+t206,Myths & fact checks,whether bats are blind
+t207,Myths & fact checks,whether cracking knuckles causes arthritis
+t208,Myths & fact checks,whether swallowed gum stays for years
+t209,Myths & fact checks,whether the Great Wall is visible from the Moon
+t210,Myths & fact checks,whether cold weather itself causes a common cold
+t211,Mathematics & puzzles,why zero is such a powerful idea
+t212,Mathematics & puzzles,how probability explains coincidence
+t213,Mathematics & puzzles,why 0.999 repeating equals 1
+t214,Mathematics & puzzles,how a magic square works
+t215,Mathematics & puzzles,what makes a prime number special
+t216,Mathematics & puzzles,how the Monty Hall problem works
+t217,Mathematics & puzzles,why negative numbers make sense
+t218,Mathematics & puzzles,how cryptography uses prime numbers
+t219,Mathematics & puzzles,what infinity means in mathematics
+t220,Mathematics & puzzles,how shortest-path algorithms find routes
+t221,Future & emerging ideas,how fusion energy could work
+t222,Future & emerging ideas,what quantum internet might enable
+t223,Future & emerging ideas,how lab-grown meat is produced
+t224,Future & emerging ideas,what carbon capture can realistically do
+t225,Future & emerging ideas,how brain-computer interfaces work
+t226,Future & emerging ideas,how self-driving cars interpret roads
+t227,Future & emerging ideas,what reusable rockets change
+t228,Future & emerging ideas,how smart materials respond to heat
+t229,Future & emerging ideas,how precision agriculture uses sensors
+t230,Future & emerging ideas,what synthetic biology can create
+t231,Psychology of digital life,why infinite scroll is compelling
+t232,Psychology of digital life,how notifications interrupt focus
+t233,Psychology of digital life,why short videos feel hard to stop watching
+t234,Psychology of digital life,how online outrage spreads
+t235,Psychology of digital life,why social proof influences clicks
+t236,Psychology of digital life,how creators use curiosity gaps
+t237,Psychology of digital life,why autoplay changes viewing habits
+t238,Psychology of digital life,how parasocial relationships form
+t239,Psychology of digital life,how filters affect self-image
+t240,Psychology of digital life,how recommendation feeds learn preferences
+t241,Transport & infrastructure,how aircraft stay in the air
+t242,Transport & infrastructure,how ships float despite their weight
+t243,Transport & infrastructure,how metro trains are controlled
+t244,Transport & infrastructure,how tunnels are built underwater
+t245,Transport & infrastructure,why runways have numbered markings
+t246,Transport & infrastructure,how traffic signals coordinate intersections
+t247,Transport & infrastructure,how high-speed rail stays stable
+t248,Transport & infrastructure,how dams generate electricity
+t249,Transport & infrastructure,how sewage gets treated
+t250,Transport & infrastructure,how drinking water reaches city homes

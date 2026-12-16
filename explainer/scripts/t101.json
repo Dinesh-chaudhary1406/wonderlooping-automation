@@ -1,0 +1,16 @@
+{
+  "id": "t101",
+  "subject": "how phishing tricks people",
+  "yt_title": "This One Message Steals Passwords 🎣 #shorts",
+  "scenes": [
+    {"text": "Your account will be blocked in 24 hours. That one line has fooled millions of people.", "headline": "BLOCKED?!", "emoji": "🎣", "stock": "hacker laptop"},
+    {"text": "Phishing messages pretend to be someone you trust: your bank, a delivery company, even your boss.", "headline": "FAKE TRUST", "emoji": "🎭", "stock": "phone message"},
+    {"text": "They create panic or excitement, a blocked account, a refund, a prize, so you act before you think.", "headline": "URGENCY", "emoji": "⏳", "stock": "stressed person phone"},
+    {"text": "The link looks real, but one letter is off, and it opens a copy of a real login page.", "headline": "LOOKALIKE LINK", "emoji": "🔗", "stock": "typing laptop"},
+    {"text": "Whatever you type there, your password, card number or OTP, goes straight to the scammer.", "headline": "STOLEN", "emoji": "🕵️", "stock": "credit card laptop"},
+    {"text": "Stay safe: never share an OTP, check the sender and the link, and open the official app yourself instead of tapping links.", "headline": "STAY SAFE", "emoji": "🛡️", "stock": "smartphone security"},
+    {"text": "Share this with someone who needs it, and follow Wonderlooping.", "headline": "SHARE THIS", "emoji": "📤", "stock": "friends phone"}
+  ],
+  "description": "Phishing scams copy trusted brands, add urgency and send you to fake login pages. Never share an OTP, check links carefully and open official apps directly.\n\nFollow Wonderlooping for curious stuff every day! 🌀",
+  "tags": ["phishing", "cybersecurity", "scam", "online safety", "OTP", "shorts"]
+}

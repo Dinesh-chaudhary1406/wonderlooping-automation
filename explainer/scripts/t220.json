@@ -1,0 +1,16 @@
+{
+  "id": "t220",
+  "subject": "how shortest-path algorithms find routes",
+  "yt_title": "How Your Maps App Finds the Fastest Route 🗺️ #shorts",
+  "scenes": [
+    {"text": "Your maps app picks the fastest route across a city in seconds, out of millions of possible paths. How?", "headline": "MILLIONS OF ROUTES", "emoji": "🗺️", "stock": "phone map navigation"},
+    {"text": "To a computer, a city is a network. Junctions are dots, and roads are lines, each with a travel time.", "headline": "DOTS & LINES", "emoji": "🕸️", "stock": "city aerial roads"},
+    {"text": "A classic method is Dijkstra's algorithm, designed by Dutch computer scientist Edsger Dijkstra back in 1956.", "headline": "DIJKSTRA", "emoji": "👓", "stock": "computer scientist"},
+    {"text": "It spreads out from your starting point like a ripple, always exploring the closest unvisited junction first.", "headline": "RIPPLE OUT", "emoji": "🌊", "stock": "water ripple"},
+    {"text": "Each junction remembers the quickest way found to reach it. When the ripple reaches your destination, the best route is known.", "headline": "BEST ROUTE", "emoji": "📍", "stock": "destination pin"},
+    {"text": "Real apps add shortcuts, like favouring roads heading toward your goal, and mix in live traffic. That's how they reroute so fast.", "headline": "LIVE TRAFFIC", "emoji": "🚦", "stock": "traffic jam"},
+    {"text": "Follow Wonderlooping for more curious stuff.", "headline": "FOLLOW FOR MORE", "emoji": "🔁", "stock": "highway night"}
+  ],
+  "description": "Navigation apps model roads as a network of junctions and weighted links. Algorithms like Dijkstra's explore outward from the start to find the shortest path, with modern speed-ups and live traffic data.\n\nFollow Wonderlooping for curious stuff every day! 🌀",
+  "tags": ["algorithms", "dijkstra", "maps", "computer science", "mathematics", "shorts"]
+}

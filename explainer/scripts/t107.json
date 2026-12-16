@@ -1,0 +1,58 @@
+{
+  "id": "t107",
+  "subject": "how end-to-end encryption works",
+  "yt_title": "How End-to-End Encryption Keeps Chats Secret 🔏 #shorts",
+  "scenes": [
+    {
+      "text": "Send a message on WhatsApp or Signal, and not even the company can read it. Here's how.",
+      "headline": "NOT EVEN THEM",
+      "emoji": "🤐",
+      "stock": "phone messaging app"
+    },
+    {
+      "text": "End-to-end encryption scrambles your message on your phone before it ever leaves.",
+      "headline": "SCRAMBLED FIRST",
+      "emoji": "🔀",
+      "stock": "smartphone close up"
+    },
+    {
+      "text": "Each phone has two keys: a public key anyone can use to lock a message, and a private key that never leaves the device.",
+      "headline": "TWO KEYS",
+      "emoji": "🗝️",
+      "stock": "keys on table"
+    },
+    {
+      "text": "Think of handing out open padlocks. Anyone can snap one shut, but only you hold the key that opens it.",
+      "headline": "PADLOCK TRICK",
+      "emoji": "🔒",
+      "stock": "padlock"
+    },
+    {
+      "text": "So the server in the middle only passes along gibberish. A hacker who breaks in sees the same gibberish.",
+      "headline": "ONLY GIBBERISH",
+      "emoji": "🧩",
+      "stock": "data center"
+    },
+    {
+      "text": "The weak spot is the ends. If someone unlocks your phone or tricks you, encryption can't help. So protect the device itself.",
+      "headline": "GUARD THE ENDS",
+      "emoji": "📱",
+      "stock": "phone lock screen"
+    },
+    {
+      "text": "Follow Wonderlooping for more curious stuff.",
+      "headline": "FOLLOW FOR MORE",
+      "emoji": "🔁",
+      "stock": "night city phone"
+    }
+  ],
+  "description": "End-to-end encryption locks a message on the sender's device with the recipient's public key, so only the recipient's private key can unlock it and servers see only scrambled data. The devices at each end still need protecting.\n\nFollow Wonderlooping for curious stuff every day! 🌀",
+  "tags": [
+    "encryption",
+    "end to end encryption",
+    "privacy",
+    "cybersecurity",
+    "whatsapp",
+    "shorts"
+  ]
+}

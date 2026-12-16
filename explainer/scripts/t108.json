@@ -1,0 +1,64 @@
+{
+  "id": "t108",
+  "subject": "how SIM-swapping scams happen",
+  "yt_title": "How Scammers Hijack Your Phone Number 📵 #shorts",
+  "scenes": [
+    {
+      "text": "Your phone suddenly loses signal. Minutes later, money leaves your bank account. That's a SIM swap scam.",
+      "headline": "NO SIGNAL",
+      "emoji": "📵",
+      "stock": "phone no signal"
+    },
+    {
+      "text": "First, scammers collect your personal details from data leaks, social media or phishing.",
+      "headline": "INFO GATHERING",
+      "emoji": "🕵️",
+      "stock": "social media scrolling"
+    },
+    {
+      "text": "Then they contact your mobile carrier pretending to be you, claim a lost phone, and ask for a new SIM.",
+      "headline": "FAKE YOU",
+      "emoji": "🎭",
+      "stock": "mobile phone store"
+    },
+    {
+      "text": "If the carrier is fooled, your number moves to their SIM card, and your phone goes dead.",
+      "headline": "NUMBER STOLEN",
+      "emoji": "📲",
+      "stock": "sim card"
+    },
+    {
+      "text": "Now every OTP sent by text goes to them, so they can reset passwords and get into your accounts.",
+      "headline": "OTPS HIJACKED",
+      "emoji": "📨",
+      "stock": "text message code"
+    },
+    {
+      "text": "Protect yourself: add extra security with your carrier, use authenticator apps over SMS, and overshare less.",
+      "headline": "LOCK IT DOWN",
+      "emoji": "🔐",
+      "stock": "phone security"
+    },
+    {
+      "text": "And if your signal vanishes for no reason, call your carrier and bank right away.",
+      "headline": "ACT FAST",
+      "emoji": "🚨",
+      "stock": "person calling phone"
+    },
+    {
+      "text": "Follow Wonderlooping for more curious stuff.",
+      "headline": "FOLLOW FOR MORE",
+      "emoji": "🔁",
+      "stock": "phone tower"
+    }
+  ],
+  "description": "In a SIM swap scam, criminals trick a mobile carrier into moving your number to their SIM so they receive your text-message codes. Extra carrier security, app-based two-factor and acting fast on sudden signal loss help protect you.\n\nFollow Wonderlooping for curious stuff every day! 🌀",
+  "tags": [
+    "sim swap",
+    "scam",
+    "cybersecurity",
+    "OTP",
+    "online safety",
+    "shorts"
+  ]
+}

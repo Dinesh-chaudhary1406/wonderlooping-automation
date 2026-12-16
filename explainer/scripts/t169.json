@@ -1,0 +1,17 @@
+{
+  "id": "t169",
+  "subject": "how 3D printers build objects",
+  "yt_title": "How a 3D Printer Builds Things One Layer at a Time 🖨️ #shorts",
+  "scenes": [
+    {"text": "A 3D printer can make a toy, a tool, even rocket parts, by stacking hundreds of paper-thin layers.", "headline": "LAYER BY LAYER", "emoji": "🖨️", "stock": "3d printer printing"},
+    {"text": "It starts with a 3D model on a computer, like a digital sculpture.", "headline": "DIGITAL MODEL", "emoji": "💻", "stock": "3d model computer"},
+    {"text": "Software called a slicer cuts that model into super thin layers and plans a path for each one.", "headline": "SLICE IT", "emoji": "🔪", "stock": "computer design software"},
+    {"text": "Most home printers melt plastic filament and squeeze it through a hot nozzle, like a precise glue gun.", "headline": "HOT NOZZLE", "emoji": "🔥", "stock": "3d printer nozzle"},
+    {"text": "The nozzle traces one layer, the platform shifts, and the next layer bonds on top.", "headline": "STACKING UP", "emoji": "📚", "stock": "3d printing timelapse"},
+    {"text": "Others use light to harden liquid resin, or lasers to fuse powdered plastic or metal.", "headline": "LIGHT AND LASERS", "emoji": "🔦", "stock": "laser machine"},
+    {"text": "Because it adds material instead of cutting it away, it can make shapes no drill could, like a ball inside a cage.", "headline": "IMPOSSIBLE SHAPES", "emoji": "🧩", "stock": "3d printed objects"},
+    {"text": "Follow Wonderlooping for more curious stuff.", "headline": "FOLLOW FOR MORE", "emoji": "🔁", "stock": "engineering workshop"}
+  ],
+  "description": "3D printers slice a digital model into thin layers and build the object one layer at a time, using melted plastic, light-cured resin or laser-fused powder. Adding material allows shapes that cutting cannot make.\n\nFollow Wonderlooping for curious stuff every day! 🌀",
+  "tags": ["3d printing", "technology", "engineering", "inventions", "manufacturing", "shorts"]
+}

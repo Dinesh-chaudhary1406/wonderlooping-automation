@@ -1,0 +1,64 @@
+{
+  "id": "t110",
+  "subject": "how to check whether a link is suspicious",
+  "yt_title": "The Padlock Doesn't Mean a Link Is Safe 🔗 #shorts",
+  "scenes": [
+    {
+      "text": "That little padlock next to a web address? Scam sites have it too.",
+      "headline": "PADLOCK MYTH",
+      "emoji": "🔒",
+      "stock": "browser address bar"
+    },
+    {
+      "text": "The padlock only means the connection is encrypted. It says nothing about who is on the other end.",
+      "headline": "NOT PROOF",
+      "emoji": "🚫",
+      "stock": "laptop screen close up"
+    },
+    {
+      "text": "Before tapping, long-press or hover over a link to see where it really goes.",
+      "headline": "PREVIEW IT",
+      "emoji": "👆",
+      "stock": "finger tapping phone"
+    },
+    {
+      "text": "Read the domain from its end. In amazon.com.deals-login.net, the real website is deals-login.net, not Amazon.",
+      "headline": "READ THE DOMAIN",
+      "emoji": "🔍",
+      "stock": "typing url"
+    },
+    {
+      "text": "Watch for tiny swaps, like a number one instead of an L, or extra words like secure or verify.",
+      "headline": "LOOKALIKE NAMES",
+      "emoji": "👀",
+      "stock": "phone message link"
+    },
+    {
+      "text": "Shortened links hide the destination, and messages that rush you are a red flag.",
+      "headline": "RED FLAGS",
+      "emoji": "🚩",
+      "stock": "warning sign"
+    },
+    {
+      "text": "When in doubt, don't click. Type the official address yourself or open the official app.",
+      "headline": "GO DIRECT",
+      "emoji": "🧭",
+      "stock": "typing on laptop"
+    },
+    {
+      "text": "Follow Wonderlooping for more curious stuff.",
+      "headline": "FOLLOW FOR MORE",
+      "emoji": "🔁",
+      "stock": "smartphone hand"
+    }
+  ],
+  "description": "A padlock only shows a connection is encrypted, not that a site is genuine. Preview links, read the real domain, watch for lookalike spellings and go to official sites directly when unsure.\n\nFollow Wonderlooping for curious stuff every day! 🌀",
+  "tags": [
+    "phishing",
+    "suspicious links",
+    "cybersecurity",
+    "online safety",
+    "scam",
+    "shorts"
+  ]
+}

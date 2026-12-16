@@ -1,0 +1,16 @@
+{
+  "id": "t241",
+  "subject": "how aircraft stay in the air",
+  "yt_title": "How Planes Really Stay Up (Not the Textbook Myth) ✈️ #shorts",
+  "scenes": [
+    {"text": "A big passenger jet can weigh hundreds of tonnes. So what's actually holding it up in the sky?", "headline": "HEAVY FLYER", "emoji": "✈️", "stock": "airplane takeoff"},
+    {"text": "Engines push the plane forward fast. That's thrust, and it fights drag, the air pushing back.", "headline": "THRUST & DRAG", "emoji": "🌬️", "stock": "jet engine"},
+    {"text": "As air rushes past, the wing's curved shape and slight upward tilt bend the airflow downwards.", "headline": "WING TILT", "emoji": "📐", "stock": "airplane wing"},
+    {"text": "Push air down, and the air pushes the wing up. Pressure also drops above the wing and rises below it. Together, that's lift.", "headline": "LIFT", "emoji": "⬆️", "stock": "plane in clouds"},
+    {"text": "You may have heard air over the top speeds up to rejoin the air below. That's a myth; it actually arrives first.", "headline": "MYTH BUSTED", "emoji": "🚫", "stock": "wind tunnel"},
+    {"text": "When lift matches the plane's weight, it holds its height. Pilots adjust speed and wing angle to climb or descend.", "headline": "BALANCE", "emoji": "⚖️", "stock": "cockpit pilots"},
+    {"text": "Follow Wonderlooping for more curious stuff.", "headline": "FOLLOW FOR MORE", "emoji": "🔁", "stock": "sunset airplane"}
+  ],
+  "description": "Planes fly because wings deflect air downward and create lower pressure above than below, producing lift that balances weight. The popular 'equal transit time' explanation is a myth.\n\nFollow Wonderlooping for curious stuff every day! 🌀",
+  "tags": ["aviation", "how planes fly", "physics", "lift", "engineering", "shorts"]
+}

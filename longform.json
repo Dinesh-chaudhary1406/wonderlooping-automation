@@ -1,0 +1,58 @@
+[
+  {
+    "id": "economy",
+    "title": "How the World's Economy Changed — 5 Rankings That Tell the Story",
+    "thumb": ["WHO RULES", "THE ECONOMY?"],
+    "intro": "Five rankings that show how the world's money moved over the last few decades.",
+    "topics": ["gdp", "gdp_ppp", "gdp_per_capita", "manufacturing", "exports"],
+    "tags": ["economy", "gdp", "world ranking", "data visualization", "bar chart race", "india", "china"]
+  },
+  {
+    "id": "people",
+    "title": "The World's People in 5 Rankings — Population, Babies, Cities & Age",
+    "thumb": ["8 BILLION", "OF US"],
+    "intro": "Five rankings about the people of planet Earth: how many we are, where babies are born, and how we age.",
+    "topics": ["population", "births", "urban_population", "older_people", "life_expectancy"],
+    "tags": ["population", "demographics", "world ranking", "data visualization", "bar chart race", "india"]
+  },
+  {
+    "id": "tech",
+    "title": "The Global Tech Race — Internet, Phones, Science & Patents",
+    "thumb": ["THE TECH", "RACE"],
+    "intro": "Six rankings that show which countries are winning the global technology race.",
+    "topics": ["internet_users", "mobile_phones", "broadband", "science_papers", "patents", "high_tech_exports"],
+    "tags": ["technology", "internet", "science", "world ranking", "data visualization", "bar chart race"]
+  },
+  {
+    "id": "money_flows",
+    "title": "Where the World's Money Flows — Remittances, Reserves & Shopping",
+    "thumb": ["FOLLOW", "THE MONEY"],
+    "intro": "Five rankings that follow the money: who sends it home, who saves it, and who spends it.",
+    "topics": ["remittances_received", "remittances_sent", "forex_reserves", "imports", "consumer_spending"],
+    "tags": ["money", "remittances", "economy", "world ranking", "data visualization", "bar chart race"]
+  },
+  {
+    "id": "power_planet",
+    "title": "Power, Food & Planet — Armies, Emissions, Grain and Fish",
+    "thumb": ["POWER", "& PLANET"],
+    "intro": "Five rankings about power and the planet: armies, emissions, and the food we grow and catch.",
+    "topics": ["military", "armed_forces", "co2", "cereal", "fish"],
+    "tags": ["military", "climate", "food", "world ranking", "data visualization", "bar chart race"]
+  },
+  {
+    "id": "work",
+    "title": "Who Does the World's Work? Jobs, Services, Farming & Tech",
+    "thumb": ["WHO DOES", "THE WORK?"],
+    "intro": "Five rankings about work: the biggest workforces, and what those workers actually produce.",
+    "topics": ["labor_force", "services", "agriculture", "ict_exports", "royalties"],
+    "tags": ["jobs", "economy", "business", "world ranking", "data visualization", "bar chart race"]
+  },
+  {
+    "id": "travel_health",
+    "title": "Travel, Health & Village Life — 5 Surprising World Rankings",
+    "thumb": ["5 SURPRISING", "RANKINGS"],
+    "intro": "Five rankings full of surprises: travel, flying, health spending, ageing and village life.",
+    "topics": ["tourist_arrivals", "air_passengers", "health_spending", "oldest_countries", "rural_population"],
+    "tags": ["travel", "health", "world ranking", "data visualization", "bar chart race", "facts"]
+  }
+]

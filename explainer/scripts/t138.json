@@ -1,0 +1,64 @@
+{
+  "id": "t138",
+  "subject": "how ants organise colonies",
+  "yt_title": "Ant Colonies Have No Boss 🐜 #shorts",
+  "scenes": [
+    {
+      "text": "An ant colony can have millions of members, and nobody is in charge. Not even the queen.",
+      "headline": "NO BOSS",
+      "emoji": "🐜",
+      "stock": "ant colony"
+    },
+    {
+      "text": "The queen's main job is laying eggs. She doesn't give orders.",
+      "headline": "QUEEN'S JOB",
+      "emoji": "👑",
+      "stock": "ant queen"
+    },
+    {
+      "text": "Workers are all female. In many species, they start as nurses inside and become foragers outside as they age.",
+      "headline": "JOB SWITCH",
+      "emoji": "🔄",
+      "stock": "ants working"
+    },
+    {
+      "text": "They communicate mostly with chemicals called pheromones, sensed with their antennae.",
+      "headline": "SMELL SIGNALS",
+      "emoji": "📡",
+      "stock": "ant antennae close up"
+    },
+    {
+      "text": "An ant that finds food leaves a scent trail home. Others follow it and add more scent, so good trails get stronger.",
+      "headline": "SCENT TRAIL",
+      "emoji": "🛤️",
+      "stock": "ants trail"
+    },
+    {
+      "text": "When food runs out, ants stop adding scent and the trail fades, so the colony shifts without anyone deciding.",
+      "headline": "SELF ORGANISING",
+      "emoji": "🧩",
+      "stock": "ants on leaf"
+    },
+    {
+      "text": "Twist: computer scientists copied this idea to find efficient routes. It's called ant colony optimisation.",
+      "headline": "ANT ALGORITHM",
+      "emoji": "💻",
+      "stock": "computer code"
+    },
+    {
+      "text": "Follow Wonderlooping for more curious stuff.",
+      "headline": "FOLLOW FOR MORE",
+      "emoji": "🔁",
+      "stock": "forest floor"
+    }
+  ],
+  "description": "Ant colonies run without a leader: the queen lays eggs, while workers follow simple rules and pheromone trails that strengthen or fade. The idea inspired ant colony optimisation algorithms.\n\nFollow Wonderlooping for curious stuff every day! 🌀",
+  "tags": [
+    "ants",
+    "insects",
+    "animals",
+    "nature",
+    "biology",
+    "shorts"
+  ]
+}

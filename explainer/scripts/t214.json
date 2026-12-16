@@ -1,0 +1,16 @@
+{
+  "id": "t214",
+  "subject": "how a magic square works",
+  "yt_title": "This Ancient Number Grid Always Adds Up to 15 🔢 #shorts",
+  "scenes": [
+    {"text": "Can you fit one to nine into a three by three grid so every row, column and diagonal adds up the same?", "headline": "PUZZLE TIME", "emoji": "🧩", "stock": "puzzle pieces"},
+    {"text": "It's called a magic square. Ancient China's famous Lo Shu square, legend says, appeared on a turtle's shell.", "headline": "LO SHU", "emoji": "🐢", "stock": "turtle"},
+    {"text": "One to nine adds up to 45. Split across three rows, each line must total 15.", "headline": "TARGET 15", "emoji": "🎯", "stock": "calculator"},
+    {"text": "The centre must be five. It sits on four lines at once, and each pair of numbers across from it adds to ten.", "headline": "CENTRE IS 5", "emoji": "⭐", "stock": "grid pattern"},
+    {"text": "One answer: top row four, nine, two. Middle row three, five, seven. Bottom row eight, one, six. Check any line: fifteen.", "headline": "THE ANSWER", "emoji": "✅", "stock": "notebook math"},
+    {"text": "The twist: every such square is this same one, just rotated or flipped.", "headline": "ONLY ONE", "emoji": "🔄", "stock": "mirror reflection"},
+    {"text": "Follow Wonderlooping for more curious stuff.", "headline": "FOLLOW FOR MORE", "emoji": "🔁", "stock": "colorful tiles"}
+  ],
+  "description": "A 3x3 magic square uses 1 to 9 so every row, column and diagonal sums to 15, with 5 in the centre. There is essentially only one such square, appearing in eight rotations and reflections.\n\nFollow Wonderlooping for curious stuff every day! 🌀",
+  "tags": ["magic square", "math puzzle", "lo shu", "mathematics", "brain teaser", "shorts"]
+}

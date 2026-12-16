@@ -1,0 +1,16 @@
+{
+  "id": "t229",
+  "subject": "how precision agriculture uses sensors",
+  "yt_title": "How Farmers Use Sensors to Grow More With Less 🌾 #shorts",
+  "scenes": [
+    {"text": "What if a farmer could know exactly which plants are thirsty, across a huge field? Sensors are making that possible.", "headline": "THIRSTY PLANTS", "emoji": "🌾", "stock": "farm field"},
+    {"text": "Treating a whole field the same wastes water and fertiliser, because soil and plants vary from spot to spot.", "headline": "NOT ALL SAME", "emoji": "🌱", "stock": "soil closeup"},
+    {"text": "Soil sensors buried in the ground measure moisture and send readings straight to the farmer's phone.", "headline": "SOIL SENSORS", "emoji": "📱", "stock": "farmer phone"},
+    {"text": "Drones and satellites photograph crops in light we can't see. Healthy plants reflect more infrared, so stressed patches stand out.", "headline": "SKY VIEW", "emoji": "🛰️", "stock": "drone over field"},
+    {"text": "GPS-guided machines can then add water, fertiliser or pesticide mainly where it's needed, instead of everywhere.", "headline": "SPOT TREATMENT", "emoji": "🚜", "stock": "tractor field"},
+    {"text": "That can save resources and cut pollution. The catch is cost, which still puts the tech out of reach for many small farms.", "headline": "THE CATCH", "emoji": "💰", "stock": "small farm"},
+    {"text": "Follow Wonderlooping for more curious stuff.", "headline": "FOLLOW FOR MORE", "emoji": "🔁", "stock": "sunrise farm"}
+  ],
+  "description": "Precision agriculture uses soil sensors, drones, satellites and GPS-guided machinery to give each part of a field what it needs. It can save water and fertiliser, though cost remains a barrier for small farms.\n\nFollow Wonderlooping for curious stuff every day! 🌀",
+  "tags": ["precision agriculture", "farming", "sensors", "future tech", "agritech", "shorts"]
+}

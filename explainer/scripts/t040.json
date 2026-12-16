@@ -1,0 +1,17 @@
+{
+  "id": "t040",
+  "subject": "how superconductors work",
+  "yt_title": "Superconductors: Electricity With Zero Resistance 🧲 #shorts",
+  "scenes": [
+    {"text": "Imagine a wire where electricity flows forever without losing any energy. Superconductors do exactly that.", "headline": "ZERO LOSS", "emoji": "♾️", "stock": "electric current"},
+    {"text": "Normal wires have resistance. Electrons bump into atoms and waste energy as heat.", "headline": "RESISTANCE", "emoji": "🔥", "stock": "glowing wire"},
+    {"text": "But cool certain materials below a critical temperature, and resistance suddenly drops to zero.", "headline": "DEEP FREEZE", "emoji": "🧊", "stock": "liquid nitrogen"},
+    {"text": "It was discovered in 1911, when mercury was cooled to about minus 269 degrees Celsius.", "headline": "SINCE 1911", "emoji": "🌡️", "stock": "vintage laboratory"},
+    {"text": "Electrons pair up and move together without scattering, like dancers gliding through a crowd.", "headline": "ELECTRON PAIRS", "emoji": "💃", "stock": "ballroom dancers"},
+    {"text": "Superconductors also push out magnetic fields, which can make a magnet float above them.", "headline": "FLOATING", "emoji": "🧲", "stock": "magnetic levitation"},
+    {"text": "They already power MRI scanners. The dream is one that works at room temperature, but so far claims have not held up.", "headline": "ROOM TEMP?", "emoji": "🏥", "stock": "mri scanner"},
+    {"text": "Follow Wonderlooping for more curious stuff.", "headline": "FOLLOW FOR MORE", "emoji": "🔁", "stock": "physics laboratory"}
+  ],
+  "description": "Superconductors carry electricity with zero resistance when cooled below a critical temperature, and they expel magnetic fields, allowing levitation. They're used in MRI machines, but no room-temperature superconductor has been confirmed.\n\nFollow Wonderlooping for curious stuff every day! 🌀",
+  "tags": ["superconductors", "physics", "technology", "science", "electricity", "shorts"]
+}

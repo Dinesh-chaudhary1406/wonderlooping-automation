@@ -1,0 +1,17 @@
+{
+  "id": "t091",
+  "subject": "how large language models predict text",
+  "yt_title": "AI Chatbots Are Just Guessing the Next Word 🤖 #shorts",
+  "scenes": [
+    {"text": "AI chatbots write essays and code, but under the hood they do one thing repeatedly: predict what comes next.", "headline": "NEXT WORD", "emoji": "🤖", "stock": "ai robot"},
+    {"text": "Text is first chopped into tokens, small chunks like words or pieces of words.", "headline": "TOKENS", "emoji": "🧩", "stock": "text on screen"},
+    {"text": "In training, it reads enormous amounts of text, predicting the next token, checking, and adjusting.", "headline": "TRAINING GAME", "emoji": "📚", "stock": "data center"},
+    {"text": "Billions of internal numbers, called parameters, tune themselves until the guesses get good.", "headline": "BILLIONS OF KNOBS", "emoji": "🎛️", "stock": "circuit board"},
+    {"text": "A technique called attention lets it weigh earlier words to decide what matters next.", "headline": "ATTENTION", "emoji": "👁️", "stock": "eye close up"},
+    {"text": "When you chat, it picks a likely token, adds it, then predicts again, one token at a time, very fast.", "headline": "ONE AT A TIME", "emoji": "⌨️", "stock": "typing keyboard"},
+    {"text": "That's why it can sound confident yet be wrong: it predicts likely text, not guaranteed truth. Double-check important facts.", "headline": "SOUNDS RIGHT", "emoji": "⚠️", "stock": "person using laptop"},
+    {"text": "Follow Wonderlooping for more curious stuff.", "headline": "FOLLOW FOR MORE", "emoji": "🔁", "stock": "computer code screen"}
+  ],
+  "description": "Large language models are trained on huge amounts of text to predict the next token, using attention to weigh earlier words. They generate replies one token at a time, which is why they can sound fluent yet be wrong.\n\nFollow Wonderlooping for curious stuff every day! 🌀",
+  "tags": ["ai", "chatgpt", "large language models", "technology", "machine learning", "shorts"]
+}

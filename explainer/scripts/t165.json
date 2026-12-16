@@ -1,0 +1,17 @@
+{
+  "id": "t165",
+  "subject": "how touchscreen displays detect fingers",
+  "yt_title": "Why Your Phone Ignores Gloves but Feels Your Finger 📱 #shorts",
+  "scenes": [
+    {"text": "Most phone screens don't feel pressure. They sense the electricity in your body.", "headline": "BODY ELECTRIC", "emoji": "📱", "stock": "touching smartphone"},
+    {"text": "Under the glass is an invisible grid of see-through conductors holding a tiny electric charge.", "headline": "HIDDEN GRID", "emoji": "🔲", "stock": "smartphone screen macro"},
+    {"text": "Your body conducts electricity, so when a finger comes close, it changes the charge at that spot.", "headline": "CHARGE SHIFT", "emoji": "⚡", "stock": "finger touching screen"},
+    {"text": "The phone measures that change, called capacitance, across the grid many times every second.", "headline": "CONSTANT SCAN", "emoji": "📊", "stock": "circuit board"},
+    {"text": "It works out exactly where the change happened, even for several fingers at once, like when you pinch to zoom.", "headline": "PINCH TO ZOOM", "emoji": "🤏", "stock": "pinch zoom phone"},
+    {"text": "Ordinary gloves block that connection, so the screen can't feel you.", "headline": "GLOVE PROBLEM", "emoji": "🧤", "stock": "winter gloves phone"},
+    {"text": "That's why touchscreen gloves have conductive threads in the fingertips, and why even a sausage can work as a stylus.", "headline": "SAUSAGE STYLUS", "emoji": "🌭", "stock": "special gloves"},
+    {"text": "Follow Wonderlooping for more curious stuff.", "headline": "FOLLOW FOR MORE", "emoji": "🔁", "stock": "smartphone city"}
+  ],
+  "description": "Capacitive touchscreens use a grid of transparent conductors. A finger changes the electric charge at that point, and the phone calculates where. Gloves insulate, so touchscreen gloves use conductive threads.\n\nFollow Wonderlooping for curious stuff every day! 🌀",
+  "tags": ["touchscreen", "smartphone", "technology", "electricity", "how things work", "shorts"]
+}

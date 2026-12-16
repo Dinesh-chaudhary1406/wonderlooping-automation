@@ -1,0 +1,16 @@
+{
+  "id": "t249",
+  "subject": "how sewage gets treated",
+  "yt_title": "Where Does Your Toilet Water Actually Go? 🚽 #shorts",
+  "scenes": [
+    {"text": "Flush, and it's gone. But in many cities, that water is just starting a journey back to clean.", "headline": "FLUSH & GO", "emoji": "🚽", "stock": "toilet flush"},
+    {"text": "Pipes carry it to a treatment plant. First, screens catch rags, plastic and grit that should never have been flushed.", "headline": "SCREENING", "emoji": "🧻", "stock": "sewage treatment plant"},
+    {"text": "Next, the water sits in big tanks. Heavy solids sink as sludge, while grease floats and is skimmed off.", "headline": "SETTLING TANKS", "emoji": "🛢️", "stock": "water tanks"},
+    {"text": "Then comes the clever part: tanks full of helpful bacteria, with air bubbled in, eat up much of the dissolved waste.", "headline": "BACTERIA CREW", "emoji": "🦠", "stock": "aeration bubbles"},
+    {"text": "After more settling, the water is often disinfected, with UV light or chlorine, before returning to a river or being reused.", "headline": "DISINFECT", "emoji": "💡", "stock": "clean river"},
+    {"text": "Even the sludge is useful. Bacteria can turn it into biogas, which some plants burn for electricity.", "headline": "WASTE TO POWER", "emoji": "🔋", "stock": "biogas plant"},
+    {"text": "Follow Wonderlooping for more curious stuff.", "headline": "FOLLOW FOR MORE", "emoji": "🔁", "stock": "river nature"}
+  ],
+  "description": "Sewage treatment screens out debris, settles solids, uses bacteria to break down dissolved waste and often disinfects the water before release or reuse. Sludge can be digested into biogas for energy.\n\nFollow Wonderlooping for curious stuff every day! 🌀",
+  "tags": ["sewage treatment", "wastewater", "infrastructure", "environment", "how things work", "shorts"]
+}

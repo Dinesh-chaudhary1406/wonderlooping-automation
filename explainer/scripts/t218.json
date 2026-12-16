@@ -1,0 +1,16 @@
+{
+  "id": "t218",
+  "subject": "how cryptography uses prime numbers",
+  "yt_title": "How Prime Numbers Protect Your Secrets Online 🔐 #shorts",
+  "scenes": [
+    {"text": "See that little padlock in your browser? Maths is guarding your data, and one classic method relies on prime numbers.", "headline": "THE PADLOCK", "emoji": "🔒", "stock": "online shopping laptop"},
+    {"text": "Here's the trick. Multiplying two primes is easy. Seven times thirteen is ninety-one.", "headline": "EASY WAY", "emoji": "✖️", "stock": "calculator"},
+    {"text": "But going backwards, finding which two primes make ninety-one, is harder. Now imagine primes hundreds of digits long.", "headline": "HARD WAY", "emoji": "🧮", "stock": "abacus"},
+    {"text": "With today's methods, even powerful computers would need an impossibly long time to split a number that huge back into its primes.", "headline": "TOO HARD", "emoji": "🖥️", "stock": "server room"},
+    {"text": "A system called RSA uses this. Data gets locked with a public number anyone can see, built from two secret primes.", "headline": "PUBLIC LOCK", "emoji": "🔓", "stock": "padlock"},
+    {"text": "Only the receiver knows those primes, which unlock the message. It's like a padlock anyone can snap shut, but only one person can open.", "headline": "PRIVATE KEY", "emoji": "🔑", "stock": "key in lock"},
+    {"text": "Follow Wonderlooping for more curious stuff.", "headline": "FOLLOW FOR MORE", "emoji": "🔁", "stock": "binary code"}
+  ],
+  "description": "RSA encryption relies on the fact that multiplying two large primes is easy but factoring their product is extremely hard with known methods. The public key can lock data; only the holder of the private key can unlock it.\n\nFollow Wonderlooping for curious stuff every day! 🌀",
+  "tags": ["cryptography", "prime numbers", "rsa", "encryption", "mathematics", "shorts"]
+}

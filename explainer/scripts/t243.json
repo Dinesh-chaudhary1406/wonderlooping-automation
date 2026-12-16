@@ -1,0 +1,16 @@
+{
+  "id": "t243",
+  "subject": "how metro trains are controlled",
+  "yt_title": "How Metro Trains Avoid Crashing Into Each Other 🚇 #shorts",
+  "scenes": [
+    {"text": "At rush hour, some metro trains arrive every two minutes or less. So what stops them from crashing?", "headline": "2-MINUTE GAPS", "emoji": "🚇", "stock": "metro train station"},
+    {"text": "Traditionally, tracks are split into sections called blocks. Only one train is allowed in a block at a time.", "headline": "ONE PER BLOCK", "emoji": "🧱", "stock": "railway tracks"},
+    {"text": "Signals show whether the block ahead is clear, a bit like traffic lights for trains.", "headline": "TRAIN SIGNALS", "emoji": "🚦", "stock": "railway signal"},
+    {"text": "Many modern metros use a radio-based system called CBTC. Trains constantly report their exact position and speed to computers.", "headline": "RADIO CONTROL", "emoji": "📡", "stock": "subway tunnel"},
+    {"text": "Instead of fixed blocks, each train gets a moving safety zone behind the one ahead, so trains can run closer together.", "headline": "MOVING BLOCK", "emoji": "↔️", "stock": "train interior"},
+    {"text": "If a train goes too fast, automatic protection hits the brakes. Some lines, including parts of the Delhi Metro, run with no driver at all.", "headline": "NO DRIVER", "emoji": "🤖", "stock": "driverless train"},
+    {"text": "Follow Wonderlooping for more curious stuff.", "headline": "FOLLOW FOR MORE", "emoji": "🔁", "stock": "city metro night"}
+  ],
+  "description": "Metro systems keep trains apart using signalling blocks or modern radio-based CBTC with moving safety zones. Automatic protection brakes trains if needed, and some lines run fully driverless.\n\nFollow Wonderlooping for curious stuff every day! 🌀",
+  "tags": ["metro", "trains", "railway signalling", "transport", "engineering", "shorts"]
+}

@@ -1,0 +1,58 @@
+{
+  "id": "t104",
+  "subject": "how two-factor authentication protects accounts",
+  "yt_title": "Why That 6-Digit Code Protects Your Account 🔐 #shorts",
+  "scenes": [
+    {
+      "text": "A hacker has your password. Your account is still safe. How?",
+      "headline": "STILL SAFE?",
+      "emoji": "🔐",
+      "stock": "hacker typing"
+    },
+    {
+      "text": "Two-factor authentication asks for two different things: something you know, like a password, and something you have, like your phone.",
+      "headline": "TWO KEYS",
+      "emoji": "🔑",
+      "stock": "phone login code"
+    },
+    {
+      "text": "After your password, you enter a short code. In authenticator apps, that code changes about every 30 seconds.",
+      "headline": "CHANGING CODE",
+      "emoji": "⏱️",
+      "stock": "authenticator app phone"
+    },
+    {
+      "text": "So a stolen password alone is useless. The attacker would also need your phone.",
+      "headline": "NOT ENOUGH",
+      "emoji": "🚫",
+      "stock": "locked door"
+    },
+    {
+      "text": "Microsoft has said this extra step blocks over 99 percent of automated attacks on accounts.",
+      "headline": "99% BLOCKED",
+      "emoji": "📉",
+      "stock": "cyber security screen"
+    },
+    {
+      "text": "The catch: scammers know this, so they call pretending to be support and ask for your code. Never share it, with anyone.",
+      "headline": "NEVER SHARE IT",
+      "emoji": "🤫",
+      "stock": "phone call scam"
+    },
+    {
+      "text": "Follow Wonderlooping for more curious stuff.",
+      "headline": "FOLLOW FOR MORE",
+      "emoji": "🔁",
+      "stock": "smartphone lock"
+    }
+  ],
+  "description": "Two-factor authentication adds a second proof, usually a short code from your phone, so a stolen password alone is not enough. Never share your codes, because scammers often ask for them.\n\nFollow Wonderlooping for curious stuff every day! 🌀",
+  "tags": [
+    "two factor authentication",
+    "2fa",
+    "cybersecurity",
+    "online safety",
+    "OTP",
+    "shorts"
+  ]
+}

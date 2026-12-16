@@ -1,0 +1,17 @@
+{
+  "id": "t178",
+  "subject": "how the Aadhaar system is designed",
+  "yt_title": "How Aadhaar Gives Over a Billion People Unique Numbers 🆔 #shorts",
+  "scenes": [
+    {"text": "How do you give more than a billion people a number, and make sure no one gets two?", "headline": "NO DOUBLES", "emoji": "🆔", "stock": "crowd india"},
+    {"text": "Aadhaar is a 12-digit number issued by UIDAI, the Unique Identification Authority of India.", "headline": "12 DIGITS", "emoji": "🔢", "stock": "id card"},
+    {"text": "The number is random. It doesn't encode your birthday, your city, or anything else about you.", "headline": "RANDOM NUMBER", "emoji": "🎲", "stock": "random numbers"},
+    {"text": "When you enrol, it records basic details plus fingerprints, iris scans and a photo.", "headline": "BIOMETRICS", "emoji": "👁️", "stock": "fingerprint scanner"},
+    {"text": "The system compares those biometrics with existing records to catch anyone already enrolled. That's called de-duplication.", "headline": "DUPLICATE CHECK", "emoji": "🔍", "stock": "data center"},
+    {"text": "In basic authentication, when a service checks your details, UIDAI replies with a simple yes or no.", "headline": "YES OR NO", "emoji": "✅", "stock": "phone verification"},
+    {"text": "One thing people often get wrong: Aadhaar is a proof of identity, but under the law it is not a proof of citizenship.", "headline": "NOT CITIZENSHIP", "emoji": "📌", "stock": "documents table"},
+    {"text": "Follow Wonderlooping for more curious stuff.", "headline": "FOLLOW FOR MORE", "emoji": "🔁", "stock": "digital india"}
+  ],
+  "description": "Aadhaar is a random 12-digit number issued by UIDAI. Biometric de-duplication aims to give each person only one number, and basic authentication returns a yes or no. Under the Aadhaar Act, it is not proof of citizenship.\n\nFollow Wonderlooping for curious stuff every day! 🌀",
+  "tags": ["aadhaar", "india", "UIDAI", "technology", "civics", "shorts"]
+}

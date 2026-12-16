@@ -1,0 +1,16 @@
+{
+  "id": "t215",
+  "subject": "what makes a prime number special",
+  "yt_title": "What Makes Prime Numbers So Special? 🔐 #shorts",
+  "scenes": [
+    {"text": "Every whole number is built from a special set of building blocks. They're called prime numbers.", "headline": "BUILDING BLOCKS", "emoji": "🧱", "stock": "toy blocks"},
+    {"text": "A prime can only be divided evenly by one and itself. Two, three, five, seven and eleven are all primes.", "headline": "ONLY 1 & ITSELF", "emoji": "🔢", "stock": "numbers"},
+    {"text": "Twelve isn't prime. It's two times two times three. And every whole number above one breaks into primes in exactly one way.", "headline": "ONE RECIPE", "emoji": "📋", "stock": "recipe cooking"},
+    {"text": "Two is the only even prime. Every other even number can be split in half.", "headline": "ODD ONE OUT", "emoji": "☝️", "stock": "number two"},
+    {"text": "About 2,300 years ago, the Greek mathematician Euclid proved the primes never run out. There are infinitely many.", "headline": "NEVER ENDING", "emoji": "♾️", "stock": "ancient greece"},
+    {"text": "And multiplying two giant primes is easy, but undoing it is incredibly hard. That one-way trick helps protect online payments.", "headline": "SECRET KEEPERS", "emoji": "🔐", "stock": "digital padlock"},
+    {"text": "Follow Wonderlooping for more curious stuff.", "headline": "FOLLOW FOR MORE", "emoji": "🔁", "stock": "math formulas"}
+  ],
+  "description": "Prime numbers are divisible only by 1 and themselves, and every whole number above 1 is a unique product of primes. Euclid proved there are infinitely many, and large primes are used in encryption.\n\nFollow Wonderlooping for curious stuff every day! 🌀",
+  "tags": ["prime numbers", "mathematics", "euclid", "numbers", "math facts", "shorts"]
+}

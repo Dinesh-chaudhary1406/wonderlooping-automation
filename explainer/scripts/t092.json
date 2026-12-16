@@ -1,0 +1,16 @@
+{
+  "id": "t092",
+  "subject": "what a neural network learns",
+  "yt_title": "What a Neural Network Actually Learns 🧠 #shorts",
+  "scenes": [
+    {"text": "Nobody programs a neural network with rules like 'cats have pointy ears'. So what is it actually learning?", "headline": "NO RULES", "emoji": "🧠", "stock": "ai network abstract"},
+    {"text": "A neural network is layers of simple maths units linked by numbers called weights. At first, those weights are random.", "headline": "RANDOM START", "emoji": "🎲", "stock": "dice rolling"},
+    {"text": "Let it guess, and when it's wrong, nudge every weight slightly toward the right answer. Repeat millions of times.", "headline": "NUDGE & REPEAT", "emoji": "🔧", "stock": "computer processing"},
+    {"text": "In image networks, early layers end up detecting edges, and middle layers spot textures like fur.", "headline": "LAYER BY LAYER", "emoji": "📐", "stock": "pixel close up"},
+    {"text": "Deeper layers respond to whole objects like faces or dogs. Nobody designed this ladder. It emerged from training.", "headline": "WHOLE OBJECTS", "emoji": "🐶", "stock": "dog portrait"},
+    {"text": "But it learns whatever works, even shortcuts. In one research demo, a model told wolves from huskies mostly by spotting snow.", "headline": "SNEAKY SHORTCUT", "emoji": "❄️", "stock": "husky in snow"},
+    {"text": "Follow Wonderlooping for more curious stuff.", "headline": "FOLLOW FOR MORE", "emoji": "🔁", "stock": "futuristic technology"}
+  ],
+  "description": "A neural network learns by adjusting weights to reduce its errors. Image models build up from edges to textures to objects, but they can also latch onto shortcuts, like snow in the background of wolf photos.\n\nFollow Wonderlooping for curious stuff every day! 🌀",
+  "tags": ["neural network", "ai", "machine learning", "technology", "deep learning", "shorts"]
+}

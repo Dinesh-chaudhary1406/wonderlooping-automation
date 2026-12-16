@@ -1,0 +1,1822 @@
+[
+  {
+    "id": "population",
+    "indicator": "SP.POP.TOTL",
+    "indicator_name": "Population, total",
+    "start": 1960,
+    "end": 2025,
+    "kind": "people",
+    "sec_per_year": 0.8,
+    "title_lines": [
+      "Most Populated",
+      "Countries in the World"
+    ],
+    "highlights": [
+      "Populated"
+    ],
+    "subtitle": "Total population  ·  {start}–{end}  ·  Source: World Bank",
+    "question": "Did you expect India to pass China?",
+    "yt_title": "Most Populated Countries ({start}–{end}) 🌍 #shorts",
+    "hook": "Watch India overtake China — population of the 10 biggest countries, {start} to {end}.",
+    "hashtags": [
+      "#population",
+      "#india",
+      "#china",
+      "#data",
+      "#shorts"
+    ]
+  },
+  {
+    "id": "gdp",
+    "indicator": "NY.GDP.MKTP.CD",
+    "indicator_name": "GDP (current US$)",
+    "start": 1990,
+    "end": 2025,
+    "kind": "usd",
+    "title_lines": [
+      "Top 10 Biggest",
+      "Economies in the World"
+    ],
+    "highlights": [
+      "Economies"
+    ],
+    "subtitle": "GDP, current US$  ·  {start}–{end}  ·  Source: World Bank",
+    "question": "Who will be #1 by 2035?",
+    "yt_title": "Biggest Economies in the World ({start}–{end}) 📈 #shorts",
+    "hook": "How the world's 10 biggest economies changed from {start} to {end}.",
+    "hashtags": [
+      "#economy",
+      "#gdp",
+      "#data",
+      "#india",
+      "#china",
+      "#shorts"
+    ]
+  },
+  {
+    "id": "gdp_per_capita",
+    "indicator": "NY.GDP.PCAP.CD",
+    "indicator_name": "GDP per capita (current US$)",
+    "start": 1990,
+    "end": 2025,
+    "kind": "usd",
+    "min_population": 1000000,
+    "title_lines": [
+      "Richest Countries",
+      "Per Person"
+    ],
+    "highlights": [
+      "Richest"
+    ],
+    "subtitle": "GDP per capita, US$ (pop. > 1M)  ·  {start}–{end}  ·  World Bank",
+    "question": "Is your country on the list?",
+    "yt_title": "Richest Countries Per Person ({start}–{end}) 💰 #shorts",
+    "hook": "Which countries are richest per person? GDP per capita, {start} to {end} (countries with 1M+ people).",
+    "hashtags": [
+      "#money",
+      "#economy",
+      "#data",
+      "#richest",
+      "#shorts"
+    ]
+  },
+  {
+    "id": "military",
+    "indicator": "MS.MIL.XPND.CD",
+    "indicator_name": "Military expenditure (current US$)",
+    "start": 1990,
+    "end": 2025,
+    "kind": "usd",
+    "min_coverage": 0.7,
+    "title_lines": [
+      "Biggest Military",
+      "Spenders on Earth"
+    ],
+    "highlights": [
+      "Military"
+    ],
+    "subtitle": "Military spending, current US$  ·  {start}–{end}  ·  World Bank / SIPRI",
+    "question": "Where will India rank in 2030?",
+    "yt_title": "Biggest Military Spenders ({start}–{end}) 🪖 #shorts",
+    "hook": "The 10 countries that spend the most on their military, {start} to {end}.",
+    "hashtags": [
+      "#military",
+      "#defence",
+      "#data",
+      "#india",
+      "#shorts"
+    ]
+  },
+  {
+    "id": "exports",
+    "indicator": "NE.EXP.GNFS.CD",
+    "indicator_name": "Exports of goods and services (current US$)",
+    "start": 1990,
+    "end": 2025,
+    "kind": "usd",
+    "title_lines": [
+      "Biggest Exporters",
+      "in the World"
+    ],
+    "highlights": [
+      "Exporters"
+    ],
+    "subtitle": "Exports of goods & services, US$  ·  {start}–{end}  ·  World Bank",
+    "question": "Can India make the top 5?",
+    "yt_title": "Biggest Exporting Countries ({start}–{end}) 🚢 #shorts",
+    "hook": "Who sells the most to the world? Exports of the top 10 countries, {start} to {end}.",
+    "hashtags": [
+      "#trade",
+      "#exports",
+      "#economy",
+      "#data",
+      "#shorts"
+    ]
+  },
+  {
+    "id": "life_expectancy",
+    "indicator": "SP.DYN.LE00.IN",
+    "indicator_name": "Life expectancy at birth, total (years)",
+    "start": 1960,
+    "end": 2025,
+    "kind": "years",
+    "sec_per_year": 0.8,
+    "min_population": 1000000,
+    "title_lines": [
+      "Countries Where",
+      "People Live Longest"
+    ],
+    "highlights": [
+      "Longest"
+    ],
+    "subtitle": "Life expectancy at birth (pop. > 1M)  ·  {start}–{end}  ·  World Bank",
+    "question": "What's their secret?",
+    "yt_title": "Where People Live the Longest ({start}–{end}) ⏳ #shorts",
+    "hook": "Life expectancy in the top 10 countries, {start} to {end} (countries with 1M+ people).",
+    "hashtags": [
+      "#health",
+      "#lifeexpectancy",
+      "#data",
+      "#facts",
+      "#shorts"
+    ]
+  },
+  {
+    "id": "births",
+    "indicator": "SP.DYN.CBRT.IN",
+    "indicator_name": "Birth rate, crude (per 1,000 people) x Population, total",
+    "start": 1960,
+    "end": 2025,
+    "kind": "count",
+    "sec_per_year": 0.8,
+    "title_lines": [
+      "Where Most Babies",
+      "Are Born Each Year"
+    ],
+    "highlights": [
+      "Babies"
+    ],
+    "subtitle": "Births per year (birth rate × population)  ·  {start}–{end}  ·  Source: World Bank",
+    "question": "Guess how many babies India has a day?",
+    "yt_title": "Where Most Babies Are Born Every Year ({start}–{end}) 👶 #shorts",
+    "hook": "Births per year in the top 10 countries, {start} to {end} — calculated from World Bank birth rates and population.",
+    "hashtags": [
+      "#population",
+      "#babies",
+      "#india",
+      "#data",
+      "#shorts"
+    ],
+    "per_population": 0.001,
+    "data_note": " multiplied by Population, total (SP.POP.TOTL)"
+  },
+  {
+    "id": "internet_users",
+    "indicator": "IT.NET.USER.ZS",
+    "indicator_name": "Individuals using the Internet (% of population) x Population, total",
+    "start": 1990,
+    "end": 2025,
+    "kind": "count",
+    "sec_per_year": 1.4,
+    "title_lines": [
+      "Countries With the",
+      "Most Internet Users"
+    ],
+    "highlights": [
+      "Internet"
+    ],
+    "subtitle": "People online (% online × population)  ·  {start}–{end}  ·  Source: World Bank",
+    "question": "Where does your country rank?",
+    "yt_title": "Countries With the Most Internet Users ({start}–{end}) 🌐 #shorts",
+    "hook": "How many people are online in each country? Top 10, {start} to {end}, from World Bank data.",
+    "hashtags": [
+      "#internet",
+      "#technology",
+      "#india",
+      "#data",
+      "#shorts"
+    ],
+    "per_population": 0.01,
+    "data_note": " multiplied by Population, total (SP.POP.TOTL)"
+  },
+  {
+    "id": "gdp_ppp",
+    "indicator": "NY.GDP.MKTP.PP.CD",
+    "indicator_name": "GDP, PPP (current international $)",
+    "start": 1990,
+    "end": 2025,
+    "kind": "usd",
+    "sec_per_year": 1.4,
+    "title_lines": [
+      "Biggest Economies",
+      "Adjusted for Prices"
+    ],
+    "highlights": [
+      "Economies"
+    ],
+    "subtitle": "GDP at purchasing power parity (intl $)  ·  {start}–{end}  ·  Source: World Bank",
+    "question": "Surprised by the top 3?",
+    "yt_title": "Biggest Economies by Real Buying Power ({start}–{end}) ⚖️ #shorts",
+    "hook": "GDP adjusted for local prices (PPP) — a different picture of the world's biggest economies, {start} to {end}.",
+    "hashtags": [
+      "#economy",
+      "#gdp",
+      "#ppp",
+      "#india",
+      "#shorts"
+    ]
+  },
+  {
+    "id": "armed_forces",
+    "indicator": "MS.MIL.TOTL.P1",
+    "indicator_name": "Armed forces personnel, total",
+    "start": 1990,
+    "end": 2025,
+    "kind": "count",
+    "sec_per_year": 1.6,
+    "title_lines": [
+      "Countries With the",
+      "Largest Armed Forces"
+    ],
+    "highlights": [
+      "Largest"
+    ],
+    "subtitle": "Armed forces personnel  ·  {start}–{end}  ·  Source: World Bank / IISS",
+    "question": "Did you expect this #1?",
+    "yt_title": "Countries With the Biggest Armed Forces ({start}–{end}) 🎖️ #shorts",
+    "hook": "Active armed forces personnel in the top 10 countries, {start} to {end}.",
+    "hashtags": [
+      "#military",
+      "#army",
+      "#india",
+      "#data",
+      "#shorts"
+    ]
+  },
+  {
+    "id": "mobile_phones",
+    "indicator": "IT.CEL.SETS",
+    "indicator_name": "Mobile cellular subscriptions",
+    "start": 1990,
+    "end": 2025,
+    "kind": "count",
+    "sec_per_year": 1.4,
+    "title_lines": [
+      "Most Mobile Phone",
+      "Connections on Earth"
+    ],
+    "highlights": [
+      "Mobile"
+    ],
+    "subtitle": "Mobile cellular subscriptions  ·  {start}–{end}  ·  Source: World Bank",
+    "question": "How many SIM cards do you have?",
+    "yt_title": "Countries With the Most Mobile Connections ({start}–{end}) 📱 #shorts",
+    "hook": "Mobile phone subscriptions in the top 10 countries, {start} to {end}.",
+    "hashtags": [
+      "#mobile",
+      "#technology",
+      "#india",
+      "#data",
+      "#shorts"
+    ]
+  },
+  {
+    "id": "remittances_received",
+    "indicator": "BX.TRF.PWKR.CD.DT",
+    "indicator_name": "Personal remittances, received (current US$)",
+    "start": 1990,
+    "end": 2025,
+    "kind": "usd",
+    "sec_per_year": 1.4,
+    "title_lines": [
+      "Money Sent Home",
+      "by Workers Abroad"
+    ],
+    "highlights": [
+      "Home"
+    ],
+    "subtitle": "Personal remittances received, US$  ·  {start}–{end}  ·  Source: World Bank",
+    "question": "Does your family get money from abroad?",
+    "yt_title": "Countries That Receive the Most Money From Abroad ({start}–{end}) 💸 #shorts",
+    "hook": "Which countries receive the most money from family members working abroad? Top 10, {start} to {end}.",
+    "hashtags": [
+      "#money",
+      "#remittances",
+      "#india",
+      "#data",
+      "#shorts"
+    ],
+    "min_coverage": 0.75
+  },
+  {
+    "id": "forex_reserves",
+    "indicator": "FI.RES.TOTL.CD",
+    "indicator_name": "Total reserves (includes gold, current US$)",
+    "start": 1980,
+    "end": 2025,
+    "kind": "usd",
+    "sec_per_year": 1.4,
+    "title_lines": [
+      "Countries With the",
+      "Biggest Money Reserves"
+    ],
+    "highlights": [
+      "Reserves"
+    ],
+    "subtitle": "Total reserves incl. gold, US$  ·  {start}–{end}  ·  Source: World Bank",
+    "question": "Why do countries save so much?",
+    "yt_title": "Countries With the Biggest Foreign Reserves ({start}–{end}) 🏦 #shorts",
+    "hook": "Foreign currency and gold reserves of the top 10 countries, {start} to {end}.",
+    "hashtags": [
+      "#money",
+      "#economy",
+      "#gold",
+      "#data",
+      "#shorts"
+    ],
+    "min_coverage": 0.8
+  },
+  {
+    "id": "science_papers",
+    "indicator": "IP.JRN.ARTC.SC",
+    "indicator_name": "Scientific and technical journal articles",
+    "start": 2000,
+    "end": 2025,
+    "kind": "count",
+    "sec_per_year": 2.0,
+    "title_lines": [
+      "Countries Publishing",
+      "the Most Science"
+    ],
+    "highlights": [
+      "Science"
+    ],
+    "subtitle": "Scientific & technical journal articles  ·  {start}–{end}  ·  Source: World Bank",
+    "question": "Who will lead science in 2040?",
+    "yt_title": "Countries Publishing the Most Scientific Research ({start}–{end}) 🔬 #shorts",
+    "hook": "Scientific and technical articles published per year by the top 10 countries, {start} to {end}.",
+    "hashtags": [
+      "#science",
+      "#research",
+      "#india",
+      "#data",
+      "#shorts"
+    ]
+  },
+  {
+    "id": "air_passengers",
+    "indicator": "IS.AIR.PSGR",
+    "indicator_name": "Air transport, passengers carried",
+    "start": 1975,
+    "end": 2025,
+    "kind": "count",
+    "sec_per_year": 1.0,
+    "title_lines": [
+      "Countries Whose Airlines",
+      "Fly the Most People"
+    ],
+    "highlights": [
+      "Airlines"
+    ],
+    "subtitle": "Passengers carried by airlines registered in each country  ·  {start}–{end}  ·  Source: World Bank",
+    "question": "Why do you think Ireland is so high?",
+    "yt_title": "Countries Whose Airlines Fly the Most Passengers ({start}–{end}) ✈️ #shorts",
+    "hook": "Passengers carried by each country's registered airlines, {start} to {end}. (Counted by where the airline is registered.)",
+    "hashtags": [
+      "#aviation",
+      "#travel",
+      "#airlines",
+      "#data",
+      "#shorts"
+    ]
+  },
+  {
+    "id": "co2",
+    "indicator": "EN.GHG.CO2.MT.CE.AR5",
+    "indicator_name": "Carbon dioxide (CO2) emissions (total) excluding LULUCF (Mt CO2e)",
+    "start": 1970,
+    "end": 2025,
+    "kind": "count",
+    "sec_per_year": 0.9,
+    "title_lines": [
+      "Biggest CO₂",
+      "Emitters on Earth"
+    ],
+    "highlights": [
+      "CO₂"
+    ],
+    "subtitle": "CO₂ emissions, tonnes per year  ·  {start}–{end}  ·  Source: World Bank",
+    "question": "What should change first?",
+    "yt_title": "Biggest CO₂ Emitting Countries ({start}–{end}) 🏭 #shorts",
+    "hook": "Total yearly CO₂ emissions of the top 10 countries, {start} to {end}.",
+    "hashtags": [
+      "#climate",
+      "#co2",
+      "#environment",
+      "#data",
+      "#shorts"
+    ],
+    "scale": 1000000.0,
+    "unit": "t"
+  },
+  {
+    "id": "tourist_arrivals",
+    "indicator": "ST.INT.ARVL",
+    "indicator_name": "International tourism, number of arrivals",
+    "start": 1995,
+    "end": 2019,
+    "kind": "count",
+    "sec_per_year": 1.9,
+    "title_lines": [
+      "Most Visited",
+      "Countries in the World"
+    ],
+    "highlights": [
+      "Visited"
+    ],
+    "subtitle": "International tourist arrivals  ·  {start}–{end}  ·  Source: World Bank",
+    "question": "Which one is on your bucket list?",
+    "yt_title": "Most Visited Countries in the World ({start}–{end}) 🧳 #shorts",
+    "hook": "International tourist arrivals in the top 10 countries, {start} to {end} (before the pandemic).",
+    "hashtags": [
+      "#travel",
+      "#tourism",
+      "#world",
+      "#data",
+      "#shorts"
+    ]
+  },
+  {
+    "id": "manufacturing",
+    "indicator": "NV.IND.MANF.CD",
+    "indicator_name": "Manufacturing, value added (current US$)",
+    "start": 1997,
+    "end": 2025,
+    "kind": "usd",
+    "sec_per_year": 1.7,
+    "title_lines": [
+      "The Factories",
+      "of the World"
+    ],
+    "highlights": [
+      "Factories"
+    ],
+    "subtitle": "Manufacturing value added, US$  ·  {start}–{end}  ·  Source: World Bank",
+    "question": "Can India become the next factory of the world?",
+    "yt_title": "Biggest Manufacturing Countries ({start}–{end}) 🏭 #shorts",
+    "hook": "Which countries make the most stuff? Manufacturing output of the top 10, {start} to {end}.",
+    "hashtags": [
+      "#manufacturing",
+      "#economy",
+      "#makeinindia",
+      "#data",
+      "#shorts"
+    ]
+  },
+  {
+    "id": "oldest_countries",
+    "indicator": "SP.POP.65UP.TO.ZS",
+    "indicator_name": "Population ages 65 and above (% of total population)",
+    "start": 1960,
+    "end": 2025,
+    "kind": "percent",
+    "sec_per_year": 0.8,
+    "title_lines": [
+      "Countries With the",
+      "Oldest Populations"
+    ],
+    "highlights": [
+      "Oldest"
+    ],
+    "subtitle": "Share of people aged 65+ (pop. > 1M)  ·  {start}–{end}  ·  Source: World Bank",
+    "question": "Is this the future for every country?",
+    "yt_title": "Countries With the Oldest Populations ({start}–{end}) 👴 #shorts",
+    "hook": "Share of people aged 65 and over in the top 10 countries, {start} to {end} (countries with 1M+ people).",
+    "hashtags": [
+      "#population",
+      "#aging",
+      "#japan",
+      "#data",
+      "#shorts"
+    ],
+    "min_population": 1000000
+  },
+  {
+    "id": "ict_exports",
+    "indicator": "BX.GSR.CCIS.CD",
+    "indicator_name": "ICT service exports (BoP, current US$)",
+    "start": 2005,
+    "end": 2025,
+    "kind": "usd",
+    "sec_per_year": 2.2,
+    "title_lines": [
+      "Who Sells the World",
+      "Its Tech Services?"
+    ],
+    "highlights": [
+      "Tech"
+    ],
+    "subtitle": "ICT service exports, US$  ·  {start}–{end}  ·  Source: World Bank",
+    "question": "Did you know India was this high?",
+    "yt_title": "Countries That Export the Most Tech Services ({start}–{end}) 💻 #shorts",
+    "hook": "Exports of computer, IT and communication services by the top 10 countries, {start} to {end}.",
+    "hashtags": [
+      "#technology",
+      "#IT",
+      "#india",
+      "#data",
+      "#shorts"
+    ]
+  },
+  {
+    "id": "older_people",
+    "indicator": "SP.POP.65UP.TO",
+    "indicator_name": "Population ages 65 and above, total",
+    "start": 1960,
+    "end": 2025,
+    "kind": "count",
+    "sec_per_year": 0.8,
+    "title_lines": [
+      "Countries With the",
+      "Most People Over 65"
+    ],
+    "highlights": [
+      "Over",
+      "65"
+    ],
+    "subtitle": "Population aged 65 and above  ·  {start}–{end}  ·  Source: World Bank",
+    "question": "Who takes care of them all?",
+    "yt_title": "Countries With the Most People Over 65 ({start}–{end}) 🧓 #shorts",
+    "hook": "Number of people aged 65 and over in the top 10 countries, {start} to {end}.",
+    "hashtags": [
+      "#population",
+      "#aging",
+      "#india",
+      "#data",
+      "#shorts"
+    ]
+  },
+  {
+    "id": "cereal",
+    "indicator": "AG.PRD.CREL.MT",
+    "indicator_name": "Cereal production (metric tons)",
+    "start": 1992,
+    "end": 2025,
+    "kind": "count",
+    "sec_per_year": 1.4,
+    "title_lines": [
+      "Countries That Grow",
+      "the Most Grain"
+    ],
+    "highlights": [
+      "Grain"
+    ],
+    "subtitle": "Cereal production (rice, wheat, maize…), tonnes  ·  {start}–{end}  ·  Source: World Bank",
+    "question": "Rice or roti — what's on your plate?",
+    "yt_title": "Countries That Grow the Most Grain ({start}–{end}) 🌾 #shorts",
+    "hook": "Cereal production — rice, wheat, maize and more — in the top 10 countries, {start} to {end}.",
+    "hashtags": [
+      "#farming",
+      "#food",
+      "#india",
+      "#data",
+      "#shorts"
+    ],
+    "unit": "t"
+  },
+  {
+    "id": "urban_population",
+    "indicator": "SP.URB.TOTL",
+    "indicator_name": "Urban population",
+    "start": 1960,
+    "end": 2025,
+    "kind": "people",
+    "sec_per_year": 0.8,
+    "title_lines": [
+      "Countries With the",
+      "Most City Dwellers"
+    ],
+    "highlights": [
+      "City"
+    ],
+    "subtitle": "People living in urban areas  ·  {start}–{end}  ·  Source: World Bank",
+    "question": "City life or village life?",
+    "yt_title": "Countries With the Most People Living in Cities ({start}–{end}) 🏙️ #shorts",
+    "hook": "Urban population of the top 10 countries, {start} to {end}.",
+    "hashtags": [
+      "#cities",
+      "#population",
+      "#india",
+      "#data",
+      "#shorts"
+    ]
+  },
+  {
+    "id": "rural_population",
+    "indicator": "SP.RUR.TOTL",
+    "indicator_name": "Rural population",
+    "start": 1960,
+    "end": 2025,
+    "kind": "people",
+    "sec_per_year": 0.8,
+    "title_lines": [
+      "Countries With the",
+      "Most Village Life"
+    ],
+    "highlights": [
+      "Village"
+    ],
+    "subtitle": "People living in rural areas  ·  {start}–{end}  ·  Source: World Bank",
+    "question": "Did you grow up in a village?",
+    "yt_title": "Countries Where the Most People Live in Villages ({start}–{end}) 🏡 #shorts",
+    "hook": "Rural population of the top 10 countries, {start} to {end}.",
+    "hashtags": [
+      "#village",
+      "#population",
+      "#india",
+      "#data",
+      "#shorts"
+    ]
+  },
+  {
+    "id": "high_tech_exports",
+    "indicator": "TX.VAL.TECH.CD",
+    "indicator_name": "High-technology exports (current US$)",
+    "start": 2007,
+    "end": 2025,
+    "kind": "usd",
+    "sec_per_year": 3.4,
+    "title_lines": [
+      "Biggest High-Tech",
+      "Exporters"
+    ],
+    "highlights": [
+      "High-Tech"
+    ],
+    "subtitle": "High-technology exports, US$  ·  {start}–{end}  ·  Source: World Bank",
+    "question": "Whose gadgets are in your pocket?",
+    "yt_title": "Countries That Export the Most High-Tech Products ({start}–{end}) 🔌 #shorts",
+    "hook": "Exports of high-tech products like electronics and aerospace by the top 10 countries, {start} to {end}.",
+    "hashtags": [
+      "#technology",
+      "#exports",
+      "#china",
+      "#data",
+      "#shorts"
+    ],
+    "min_coverage": 0.8
+  },
+  {
+    "id": "imports",
+    "indicator": "NE.IMP.GNFS.CD",
+    "indicator_name": "Imports of goods and services (current US$)",
+    "start": 1990,
+    "end": 2025,
+    "kind": "usd",
+    "sec_per_year": 1.4,
+    "title_lines": [
+      "Countries That Buy",
+      "the Most From the World"
+    ],
+    "highlights": [
+      "Buy"
+    ],
+    "subtitle": "Imports of goods & services, US$  ·  {start}–{end}  ·  Source: World Bank",
+    "question": "What does your country import most?",
+    "yt_title": "Biggest Importing Countries ({start}–{end}) 📦 #shorts",
+    "hook": "Which countries buy the most from the rest of the world? Imports of the top 10, {start} to {end}.",
+    "hashtags": [
+      "#trade",
+      "#imports",
+      "#economy",
+      "#data",
+      "#shorts"
+    ]
+  },
+  {
+    "id": "patents",
+    "indicator": "IP.PAT.RESD",
+    "indicator_name": "Patent applications, residents",
+    "start": 1993,
+    "end": 2025,
+    "kind": "count",
+    "sec_per_year": 1.5,
+    "title_lines": [
+      "Countries Filing the",
+      "Most Patents"
+    ],
+    "highlights": [
+      "Patents"
+    ],
+    "subtitle": "Patent applications by residents  ·  {start}–{end}  ·  Source: World Bank",
+    "question": "What would you invent?",
+    "yt_title": "Countries Filing the Most Patents ({start}–{end}) 💡 #shorts",
+    "hook": "Patent applications filed by residents of the top 10 countries, {start} to {end}.",
+    "hashtags": [
+      "#inventions",
+      "#innovation",
+      "#china",
+      "#data",
+      "#shorts"
+    ],
+    "min_coverage": 0.7
+  },
+  {
+    "id": "remittances_sent",
+    "indicator": "BM.TRF.PWKR.CD.DT",
+    "indicator_name": "Personal remittances, paid (current US$)",
+    "start": 1995,
+    "end": 2025,
+    "kind": "usd",
+    "sec_per_year": 1.6,
+    "title_lines": [
+      "Countries Where",
+      "Migrant Money Comes From"
+    ],
+    "highlights": [
+      "Migrant"
+    ],
+    "subtitle": "Personal remittances paid, US$  ·  {start}–{end}  ·  Source: World Bank",
+    "question": "Do you know someone working abroad?",
+    "yt_title": "Countries Sending the Most Money Abroad ({start}–{end}) 🌍 #shorts",
+    "hook": "Money sent home by workers living in the top 10 countries, {start} to {end}.",
+    "hashtags": [
+      "#money",
+      "#remittances",
+      "#gulf",
+      "#data",
+      "#shorts"
+    ],
+    "min_coverage": 0.75
+  },
+  {
+    "id": "labor_force",
+    "indicator": "SL.TLF.TOTL.IN",
+    "indicator_name": "Labor force, total",
+    "start": 1990,
+    "end": 2025,
+    "kind": "people",
+    "sec_per_year": 1.4,
+    "title_lines": [
+      "Countries With the",
+      "Biggest Workforce"
+    ],
+    "highlights": [
+      "Workforce"
+    ],
+    "subtitle": "Total labour force  ·  {start}–{end}  ·  Source: World Bank",
+    "question": "What job do you do?",
+    "yt_title": "Countries With the Biggest Workforce ({start}–{end}) 👷 #shorts",
+    "hook": "Number of people in the labour force in the top 10 countries, {start} to {end}.",
+    "hashtags": [
+      "#jobs",
+      "#economy",
+      "#india",
+      "#data",
+      "#shorts"
+    ]
+  },
+  {
+    "id": "broadband",
+    "indicator": "IT.NET.BBND",
+    "indicator_name": "Fixed broadband subscriptions",
+    "start": 2004,
+    "end": 2025,
+    "kind": "count",
+    "sec_per_year": 3.0,
+    "title_lines": [
+      "Countries With the",
+      "Most Home Broadband"
+    ],
+    "highlights": [
+      "Broadband"
+    ],
+    "subtitle": "Fixed broadband subscriptions  ·  {start}–{end}  ·  Source: World Bank",
+    "question": "Wi-Fi or mobile data?",
+    "yt_title": "Countries With the Most Home Broadband ({start}–{end}) 📶 #shorts",
+    "hook": "Fixed broadband internet subscriptions in the top 10 countries, {start} to {end}.",
+    "hashtags": [
+      "#internet",
+      "#broadband",
+      "#technology",
+      "#data",
+      "#shorts"
+    ]
+  },
+  {
+    "id": "fish",
+    "indicator": "ER.FSH.PROD.MT",
+    "indicator_name": "Total fisheries production (metric tons)",
+    "start": 1960,
+    "end": 2025,
+    "kind": "count",
+    "sec_per_year": 0.8,
+    "title_lines": [
+      "Biggest Fish",
+      "Producers on Earth"
+    ],
+    "highlights": [
+      "Fish"
+    ],
+    "subtitle": "Fish caught + farmed, tonnes  ·  {start}–{end}  ·  Source: World Bank",
+    "question": "Fish curry fans, where are you from?",
+    "yt_title": "Countries That Produce the Most Fish ({start}–{end}) 🐟 #shorts",
+    "hook": "Fish caught and farmed by the top 10 countries, {start} to {end}.",
+    "hashtags": [
+      "#fish",
+      "#food",
+      "#ocean",
+      "#data",
+      "#shorts"
+    ],
+    "unit": "t"
+  },
+  {
+    "id": "health_spending",
+    "indicator": "SH.XPD.CHEX.PC.CD",
+    "indicator_name": "Current health expenditure per capita (current US$)",
+    "start": 2000,
+    "end": 2025,
+    "kind": "usd",
+    "sec_per_year": 2.0,
+    "title_lines": [
+      "Countries That Spend Most",
+      "on Health per Person"
+    ],
+    "highlights": [
+      "Health"
+    ],
+    "subtitle": "Health spending per person, US$ (pop. > 1M)  ·  {start}–{end}  ·  Source: World Bank",
+    "question": "Does more money mean longer lives?",
+    "yt_title": "Countries That Spend the Most on Health per Person ({start}–{end}) 🏥 #shorts",
+    "hook": "Health spending per person in the top 10 countries, {start} to {end} (countries with 1M+ people).",
+    "hashtags": [
+      "#health",
+      "#money",
+      "#healthcare",
+      "#data",
+      "#shorts"
+    ],
+    "min_population": 1000000
+  },
+  {
+    "id": "consumer_spending",
+    "indicator": "NE.CON.PRVT.CD",
+    "indicator_name": "Households and NPISHs final consumption expenditure (current US$)",
+    "start": 1990,
+    "end": 2025,
+    "kind": "usd",
+    "sec_per_year": 1.7,
+    "title_lines": [
+      "The World's Biggest",
+      "Shoppers"
+    ],
+    "highlights": [
+      "Shoppers"
+    ],
+    "subtitle": "Household consumption spending, US$  ·  {start}–{end}  ·  Source: World Bank",
+    "question": "What did you buy this week?",
+    "yt_title": "Countries Where People Spend the Most ({start}–{end}) 🛍️ #shorts",
+    "hook": "Total household spending in the top 10 countries, {start} to {end}.",
+    "hashtags": [
+      "#money",
+      "#shopping",
+      "#economy",
+      "#data",
+      "#shorts"
+    ]
+  },
+  {
+    "id": "royalties",
+    "indicator": "BX.GSR.ROYL.CD",
+    "indicator_name": "Charges for the use of intellectual property, receipts (BoP, current US$)",
+    "start": 2005,
+    "end": 2025,
+    "kind": "usd",
+    "sec_per_year": 2.2,
+    "title_lines": [
+      "Countries Earning",
+      "Most From Ideas"
+    ],
+    "highlights": [
+      "Ideas"
+    ],
+    "subtitle": "Intellectual property receipts (royalties & licences), US$  ·  {start}–{end}  ·  Source: World Bank",
+    "question": "Which idea would you license?",
+    "yt_title": "Countries That Earn the Most From Ideas ({start}–{end}) 🧠 #shorts",
+    "hook": "Money earned from patents, brands, software and other licences by the top 10 countries, {start} to {end}.",
+    "hashtags": [
+      "#innovation",
+      "#business",
+      "#technology",
+      "#data",
+      "#shorts"
+    ],
+    "min_coverage": 0.75
+  },
+  {
+    "id": "agriculture",
+    "indicator": "NV.AGR.TOTL.CD",
+    "indicator_name": "Agriculture, forestry, and fishing, value added (current US$)",
+    "start": 1994,
+    "end": 2025,
+    "kind": "usd",
+    "sec_per_year": 1.6,
+    "title_lines": [
+      "Biggest Farming",
+      "Economies"
+    ],
+    "highlights": [
+      "Farming"
+    ],
+    "subtitle": "Agriculture, forestry & fishing value added, US$  ·  {start}–{end}  ·  Source: World Bank",
+    "question": "Thank a farmer today?",
+    "yt_title": "Countries With the Biggest Farming Economies ({start}–{end}) 🚜 #shorts",
+    "hook": "Value of farming, forestry and fishing in the top 10 countries, {start} to {end}.",
+    "hashtags": [
+      "#farming",
+      "#agriculture",
+      "#india",
+      "#data",
+      "#shorts"
+    ]
+  },
+  {
+    "id": "services",
+    "indicator": "NV.SRV.TOTL.CD",
+    "indicator_name": "Services, value added (current US$)",
+    "start": 1997,
+    "end": 2025,
+    "kind": "usd",
+    "sec_per_year": 1.7,
+    "title_lines": [
+      "Biggest Service",
+      "Economies"
+    ],
+    "highlights": [
+      "Service"
+    ],
+    "subtitle": "Services value added (banking, IT, retail, tourism…), US$  ·  {start}–{end}  ·  Source: World Bank",
+    "question": "Do you work in services?",
+    "yt_title": "Countries With the Biggest Service Economies ({start}–{end}) 🛎️ #shorts",
+    "hook": "Value of services — banking, IT, shops, tourism and more — in the top 10 countries, {start} to {end}.",
+    "hashtags": [
+      "#economy",
+      "#services",
+      "#business",
+      "#data",
+      "#shorts"
+    ]
+  },
+  {
+    "id": "children",
+    "indicator": "SP.POP.0014.TO",
+    "indicator_name": "Population ages 0-14, total",
+    "start": 1960,
+    "end": 2025,
+    "kind": "count",
+    "sec_per_year": 0.7,
+    "title_lines": [
+      "Countries With",
+      "the Most Children"
+    ],
+    "highlights": [
+      "Children"
+    ],
+    "subtitle": "Children aged 0–14  ·  {start}–{end}  ·  Source: World Bank",
+    "question": "How many kids are in your family?",
+    "yt_title": "Countries With the Most Children ({start}–{end}) 🧒 #shorts",
+    "hook": "Number of children aged 0 to 14 in the top 10 countries, {start} to {end}.",
+    "hashtags": [
+      "#population",
+      "#children",
+      "#india",
+      "#data",
+      "#shorts"
+    ]
+  },
+  {
+    "id": "megacities",
+    "indicator": "EN.URB.LCTY",
+    "indicator_name": "Population in largest city",
+    "start": 1960,
+    "end": 2025,
+    "kind": "count",
+    "sec_per_year": 0.7,
+    "title_lines": [
+      "Countries With the",
+      "Biggest Mega-City"
+    ],
+    "highlights": [
+      "Mega-City"
+    ],
+    "subtitle": "Population of each country's largest city  ·  {start}–{end}  ·  Source: World Bank",
+    "question": "Guess which city is #1?",
+    "yt_title": "Countries With the Biggest Mega-Cities ({start}–{end}) 🌆 #shorts",
+    "hook": "How many people live in each country's biggest city? Top 10, {start} to {end}.",
+    "hashtags": [
+      "#cities",
+      "#population",
+      "#india",
+      "#data",
+      "#shorts"
+    ]
+  },
+  {
+    "id": "stock_markets",
+    "indicator": "CM.MKT.LCAP.CD",
+    "indicator_name": "Market capitalization of listed domestic companies (current US$)",
+    "start": 1990,
+    "end": 2025,
+    "kind": "usd",
+    "sec_per_year": 1.45,
+    "title_lines": [
+      "The Biggest Stock",
+      "Markets on Earth"
+    ],
+    "highlights": [
+      "Stock"
+    ],
+    "subtitle": "Value of listed domestic companies, US$  ·  {start}–{end}  ·  Source: World Bank",
+    "question": "Do you invest in stocks?",
+    "yt_title": "Countries With the Biggest Stock Markets ({start}–{end}) 📈 #shorts",
+    "hook": "Total value of all listed companies in the top 10 countries, {start} to {end}.",
+    "hashtags": [
+      "#stockmarket",
+      "#investing",
+      "#india",
+      "#data",
+      "#shorts"
+    ],
+    "min_coverage": 0.6
+  },
+  {
+    "id": "fertility",
+    "indicator": "SP.DYN.TFRT.IN",
+    "indicator_name": "Fertility rate, total (births per woman)",
+    "start": 1960,
+    "end": 2025,
+    "kind": "decimal",
+    "sec_per_year": 0.72,
+    "title_lines": [
+      "Where Families Have",
+      "the Most Children"
+    ],
+    "highlights": [
+      "Most Children"
+    ],
+    "subtitle": "Average births per woman (countries over 1M people)  ·  {start}–{end}  ·  Source: World Bank",
+    "question": "How many siblings do you have?",
+    "yt_title": "Countries With the Highest Birth Rates ({start}–{end}) 👶 #shorts",
+    "hook": "Average number of children per woman in the top 10 countries, {start} to {end}.",
+    "hashtags": [
+      "#population",
+      "#family",
+      "#world",
+      "#data",
+      "#shorts"
+    ],
+    "min_population": 1000000.0
+  },
+  {
+    "id": "arms_exports",
+    "indicator": "MS.MIL.XPRT.KD",
+    "indicator_name": "Arms exports (SIPRI trend indicator values)",
+    "start": 1990,
+    "end": 2025,
+    "kind": "count",
+    "sec_per_year": 1.45,
+    "title_lines": [
+      "The World's Biggest",
+      "Weapons Sellers"
+    ],
+    "highlights": [
+      "Weapons"
+    ],
+    "subtitle": "Arms exports, SIPRI trend-indicator value  ·  {start}–{end}  ·  SIPRI via World Bank",
+    "question": "Surprised by #2?",
+    "yt_title": "Countries That Sell the Most Weapons ({start}–{end}) 🛡️ #shorts",
+    "hook": "Major arms exports of the top 10 countries, {start} to {end}, measured in SIPRI trend-indicator values.",
+    "hashtags": [
+      "#military",
+      "#defence",
+      "#geopolitics",
+      "#data",
+      "#shorts"
+    ],
+    "min_coverage": 0.75
+  },
+  {
+    "id": "arms_imports",
+    "indicator": "MS.MIL.MPRT.KD",
+    "indicator_name": "Arms imports (SIPRI trend indicator values)",
+    "start": 1990,
+    "end": 2025,
+    "kind": "count",
+    "sec_per_year": 3.1,
+    "title_lines": [
+      "The World's Biggest",
+      "Weapons Buyers"
+    ],
+    "highlights": [
+      "Buyers"
+    ],
+    "subtitle": "Arms imports, SIPRI trend-indicator value  ·  {start}–{end}  ·  SIPRI via World Bank",
+    "question": "Did you expect India here?",
+    "yt_title": "Countries That Buy the Most Weapons ({start}–{end}) ⚔️ #shorts",
+    "hook": "Major arms imports of the top 10 countries, {start} to {end}, measured in SIPRI trend-indicator values.",
+    "hashtags": [
+      "#military",
+      "#defence",
+      "#india",
+      "#data",
+      "#shorts"
+    ]
+  },
+  {
+    "id": "working_age",
+    "indicator": "SP.POP.1564.TO",
+    "indicator_name": "Population ages 15-64, total",
+    "start": 1960,
+    "end": 2025,
+    "kind": "count",
+    "sec_per_year": 0.7,
+    "title_lines": [
+      "Countries With the",
+      "Most Working-Age People"
+    ],
+    "highlights": [
+      "Working-Age"
+    ],
+    "subtitle": "People aged 15–64  ·  {start}–{end}  ·  Source: World Bank",
+    "question": "Is this India's biggest advantage?",
+    "yt_title": "Countries With the Most Working-Age People ({start}–{end}) 👷 #shorts",
+    "hook": "People aged 15 to 64 in the top 10 countries, {start} to {end}.",
+    "hashtags": [
+      "#population",
+      "#jobs",
+      "#india",
+      "#data",
+      "#shorts"
+    ]
+  },
+  {
+    "id": "methane",
+    "indicator": "EN.GHG.CH4.MT.CE.AR5",
+    "indicator_name": "Methane (CH4) emissions (total) excluding LULUCF (Mt CO2e)",
+    "start": 1970,
+    "end": 2025,
+    "kind": "count",
+    "sec_per_year": 0.85,
+    "title_lines": [
+      "Biggest Methane",
+      "Emitters on Earth"
+    ],
+    "highlights": [
+      "Methane"
+    ],
+    "subtitle": "Methane emissions, tonnes CO₂-equivalent  ·  {start}–{end}  ·  Source: World Bank",
+    "question": "Did you know cows were part of this?",
+    "yt_title": "Countries That Emit the Most Methane ({start}–{end}) 🐄 #shorts",
+    "hook": "Yearly methane emissions of the top 10 countries, {start} to {end}, in tonnes of CO₂-equivalent.",
+    "hashtags": [
+      "#climate",
+      "#methane",
+      "#environment",
+      "#data",
+      "#shorts"
+    ],
+    "scale": 1000000.0,
+    "unit": "t"
+  },
+  {
+    "id": "co2_per_person",
+    "indicator": "EN.GHG.CO2.PC.CE.AR5",
+    "indicator_name": "Carbon dioxide (CO2) emissions excluding LULUCF per capita (t CO2e/capita)",
+    "start": 1970,
+    "end": 2025,
+    "kind": "decimal",
+    "sec_per_year": 0.85,
+    "title_lines": [
+      "Biggest CO₂ Emitters",
+      "Per Person"
+    ],
+    "highlights": [
+      "Per Person"
+    ],
+    "subtitle": "CO₂ per person, tonnes (countries over 1M people)  ·  {start}–{end}  ·  Source: World Bank",
+    "question": "Where is your country?",
+    "yt_title": "Countries With the Most CO₂ Per Person ({start}–{end}) 🌍 #shorts",
+    "hook": "CO₂ emissions per person in the top 10 countries, {start} to {end}.",
+    "hashtags": [
+      "#climate",
+      "#co2",
+      "#environment",
+      "#data",
+      "#shorts"
+    ],
+    "min_population": 1000000.0,
+    "unit": "t"
+  },
+  {
+    "id": "greenhouse",
+    "indicator": "EN.GHG.ALL.MT.CE.AR5",
+    "indicator_name": "Total greenhouse gas emissions excluding LULUCF (Mt CO2e)",
+    "start": 1970,
+    "end": 2025,
+    "kind": "count",
+    "sec_per_year": 0.85,
+    "title_lines": [
+      "Biggest Greenhouse",
+      "Gas Emitters"
+    ],
+    "highlights": [
+      "Greenhouse"
+    ],
+    "subtitle": "All greenhouse gases, tonnes CO₂-equivalent  ·  {start}–{end}  ·  Source: World Bank",
+    "question": "Who should cut first?",
+    "yt_title": "Countries That Emit the Most Greenhouse Gases ({start}–{end}) 🏭 #shorts",
+    "hook": "Total greenhouse gas emissions of the top 10 countries, {start} to {end}.",
+    "hashtags": [
+      "#climate",
+      "#environment",
+      "#globalwarming",
+      "#data",
+      "#shorts"
+    ],
+    "scale": 1000000.0,
+    "unit": "t"
+  },
+  {
+    "id": "landlines",
+    "indicator": "IT.MLT.MAIN",
+    "indicator_name": "Fixed telephone subscriptions",
+    "start": 1960,
+    "end": 2025,
+    "kind": "count",
+    "sec_per_year": 1.15,
+    "title_lines": [
+      "The Rise and Fall",
+      "of the Landline Phone"
+    ],
+    "highlights": [
+      "Landline"
+    ],
+    "subtitle": "Fixed telephone subscriptions  ·  {start}–{end}  ·  Source: World Bank",
+    "question": "Does your home still have one?",
+    "yt_title": "Countries With the Most Landline Phones ({start}–{end}) ☎️ #shorts",
+    "hook": "Home and office telephone lines in the top 10 countries, {start} to {end}.",
+    "hashtags": [
+      "#technology",
+      "#phone",
+      "#nostalgia",
+      "#data",
+      "#shorts"
+    ]
+  },
+  {
+    "id": "air_freight",
+    "indicator": "IS.AIR.GOOD.MT.K1",
+    "indicator_name": "Air transport, freight (million ton-km)",
+    "start": 1975,
+    "end": 2025,
+    "kind": "count",
+    "sec_per_year": 1.2,
+    "title_lines": [
+      "Countries That Fly",
+      "the Most Cargo"
+    ],
+    "highlights": [
+      "Cargo"
+    ],
+    "subtitle": "Air freight carried by each country's airlines, tonne-km  ·  {start}–{end}  ·  Source: World Bank",
+    "question": "Guess what your last parcel flew in?",
+    "yt_title": "Countries Whose Airlines Fly the Most Cargo ({start}–{end}) 📦 #shorts",
+    "hook": "Air cargo carried by each country's registered airlines, {start} to {end}.",
+    "hashtags": [
+      "#aviation",
+      "#cargo",
+      "#trade",
+      "#data",
+      "#shorts"
+    ],
+    "scale": 1000000.0,
+    "unit": "t-km"
+  },
+  {
+    "id": "secure_servers",
+    "indicator": "IT.NET.SECR",
+    "indicator_name": "Secure Internet servers",
+    "start": 2010,
+    "end": 2025,
+    "kind": "count",
+    "sec_per_year": 3.3,
+    "title_lines": [
+      "Countries Hosting the",
+      "Most Secure Servers"
+    ],
+    "highlights": [
+      "Servers"
+    ],
+    "subtitle": "Secure internet servers  ·  {start}–{end}  ·  Source: World Bank",
+    "question": "Where is your website hosted?",
+    "yt_title": "Countries With the Most Secure Internet Servers ({start}–{end}) 🔐 #shorts",
+    "hook": "Secure (encrypted) internet servers in the top 10 countries, {start} to {end}.",
+    "hashtags": [
+      "#internet",
+      "#technology",
+      "#cybersecurity",
+      "#data",
+      "#shorts"
+    ]
+  },
+  {
+    "id": "service_exports",
+    "indicator": "TX.VAL.SERV.CD.WT",
+    "indicator_name": "Commercial service exports (current US$)",
+    "start": 1980,
+    "end": 2025,
+    "kind": "usd",
+    "sec_per_year": 2.3,
+    "title_lines": [
+      "Countries Selling the",
+      "Most Services Abroad"
+    ],
+    "highlights": [
+      "Services"
+    ],
+    "subtitle": "Commercial service exports (IT, finance, travel…), US$  ·  {start}–{end}  ·  Source: World Bank",
+    "question": "Where does India land?",
+    "yt_title": "Biggest Exporters of Services ({start}–{end}) 💼 #shorts",
+    "hook": "Exports of services — software, finance, travel, consulting — by the top 10 countries, {start} to {end}.",
+    "hashtags": [
+      "#economy",
+      "#services",
+      "#india",
+      "#data",
+      "#shorts"
+    ]
+  },
+  {
+    "id": "industry",
+    "indicator": "NV.IND.TOTL.CD",
+    "indicator_name": "Industry (including construction), value added (current US$)",
+    "start": 1994,
+    "end": 2025,
+    "kind": "usd",
+    "sec_per_year": 1.9,
+    "title_lines": [
+      "Biggest Industrial",
+      "Powers on Earth"
+    ],
+    "highlights": [
+      "Industrial"
+    ],
+    "subtitle": "Industry incl. construction, value added, US$  ·  {start}–{end}  ·  Source: World Bank",
+    "question": "Who builds the most?",
+    "yt_title": "Countries With the Biggest Industry ({start}–{end}) 🏗️ #shorts",
+    "hook": "Value of industry — factories, mining, energy and construction — in the top 10 countries, {start} to {end}.",
+    "hashtags": [
+      "#economy",
+      "#industry",
+      "#india",
+      "#data",
+      "#shorts"
+    ]
+  },
+  {
+    "id": "investment",
+    "indicator": "NE.GDI.TOTL.CD",
+    "indicator_name": "Gross capital formation (current US$)",
+    "start": 1990,
+    "end": 2025,
+    "kind": "usd",
+    "sec_per_year": 1.6,
+    "title_lines": [
+      "Countries Investing",
+      "the Most Every Year"
+    ],
+    "highlights": [
+      "Investing"
+    ],
+    "subtitle": "Gross capital formation (roads, factories, homes…), US$  ·  {start}–{end}  ·  Source: World Bank",
+    "question": "Can you spot India's rise?",
+    "yt_title": "Countries That Invest the Most Every Year ({start}–{end}) 🏗️ #shorts",
+    "hook": "Money spent on new roads, factories, machines and buildings in the top 10 countries, {start} to {end}.",
+    "hashtags": [
+      "#economy",
+      "#investment",
+      "#india",
+      "#data",
+      "#shorts"
+    ]
+  },
+  {
+    "id": "gov_spending",
+    "indicator": "NE.CON.GOVT.CD",
+    "indicator_name": "General government final consumption expenditure (current US$)",
+    "start": 1990,
+    "end": 2025,
+    "kind": "usd",
+    "sec_per_year": 1.6,
+    "title_lines": [
+      "Governments That",
+      "Spend the Most"
+    ],
+    "highlights": [
+      "Spend"
+    ],
+    "subtitle": "Government consumption spending, US$  ·  {start}–{end}  ·  Source: World Bank",
+    "question": "Is your government spending well?",
+    "yt_title": "Governments That Spend the Most Money ({start}–{end}) 🏛️ #shorts",
+    "hook": "Yearly government spending on services and salaries in the top 10 countries, {start} to {end}.",
+    "hashtags": [
+      "#economy",
+      "#government",
+      "#money",
+      "#data",
+      "#shorts"
+    ]
+  },
+  {
+    "id": "savings",
+    "indicator": "NY.GNS.ICTR.CD",
+    "indicator_name": "Gross savings (current US$)",
+    "start": 1990,
+    "end": 2025,
+    "kind": "usd",
+    "sec_per_year": 2.4,
+    "title_lines": [
+      "Countries That Save",
+      "the Most Money"
+    ],
+    "highlights": [
+      "Save"
+    ],
+    "subtitle": "Gross national savings, US$  ·  {start}–{end}  ·  Source: World Bank",
+    "question": "Are you a saver or a spender?",
+    "yt_title": "Countries That Save the Most Money ({start}–{end}) 🐷 #shorts",
+    "hook": "Total yearly savings of the top 10 countries, {start} to {end}.",
+    "hashtags": [
+      "#money",
+      "#savings",
+      "#economy",
+      "#data",
+      "#shorts"
+    ]
+  },
+  {
+    "id": "debt",
+    "indicator": "DT.DOD.DECT.CD",
+    "indicator_name": "External debt stocks, total (DOD, current US$)",
+    "start": 1970,
+    "end": 2025,
+    "kind": "usd",
+    "sec_per_year": 1.4,
+    "title_lines": [
+      "Developing Countries",
+      "With the Most Debt"
+    ],
+    "highlights": [
+      "Debt"
+    ],
+    "subtitle": "External debt of low & middle income countries, US$  ·  {start}–{end}  ·  Source: World Bank",
+    "question": "Is borrowing good or bad?",
+    "yt_title": "Developing Countries With the Most Foreign Debt ({start}–{end}) 💳 #shorts",
+    "hook": "Foreign debt of the top 10 low- and middle-income countries, {start} to {end} (the World Bank tracks only these).",
+    "hashtags": [
+      "#economy",
+      "#debt",
+      "#money",
+      "#data",
+      "#shorts"
+    ]
+  },
+  {
+    "id": "fdi_in",
+    "indicator": "BX.KLT.DINV.CD.WD",
+    "indicator_name": "Foreign direct investment, net inflows (BoP, current US$)",
+    "start": 1990,
+    "end": 2025,
+    "kind": "usd",
+    "sec_per_year": 1.4,
+    "title_lines": [
+      "Where Foreign Companies",
+      "Invest the Most"
+    ],
+    "highlights": [
+      "Invest"
+    ],
+    "subtitle": "Foreign direct investment, net inflows, US$  ·  {start}–{end}  ·  Source: World Bank",
+    "question": "Why do companies pick these countries?",
+    "yt_title": "Countries Getting the Most Foreign Investment ({start}–{end}) 🌐 #shorts",
+    "hook": "Money foreign companies put into factories and businesses in the top 10 countries each year, {start} to {end}.",
+    "hashtags": [
+      "#economy",
+      "#investment",
+      "#business",
+      "#data",
+      "#shorts"
+    ]
+  },
+  {
+    "id": "fdi_out",
+    "indicator": "BM.KLT.DINV.CD.WD",
+    "indicator_name": "Foreign direct investment, net outflows (BoP, current US$)",
+    "start": 1990,
+    "end": 2025,
+    "kind": "usd",
+    "sec_per_year": 2.3,
+    "title_lines": [
+      "Countries Investing",
+      "the Most Abroad"
+    ],
+    "highlights": [
+      "Abroad"
+    ],
+    "subtitle": "Foreign direct investment, net outflows, US$  ·  {start}–{end}  ·  Source: World Bank",
+    "question": "Who owns the world's companies?",
+    "yt_title": "Countries Investing the Most Abroad ({start}–{end}) 🌏 #shorts",
+    "hook": "Money each country's companies invest in other countries every year, top 10, {start} to {end}.",
+    "hashtags": [
+      "#economy",
+      "#investment",
+      "#business",
+      "#data",
+      "#shorts"
+    ]
+  },
+  {
+    "id": "listed_companies",
+    "indicator": "CM.MKT.LDOM.NO",
+    "indicator_name": "Listed domestic companies, total",
+    "start": 1990,
+    "end": 2025,
+    "kind": "count",
+    "sec_per_year": 1.45,
+    "title_lines": [
+      "Countries With the",
+      "Most Listed Companies"
+    ],
+    "highlights": [
+      "Listed"
+    ],
+    "subtitle": "Domestic companies listed on stock exchanges  ·  {start}–{end}  ·  Source: World Bank",
+    "question": "Ever bought a share?",
+    "yt_title": "Countries With the Most Companies on the Stock Market ({start}–{end}) 🏢 #shorts",
+    "hook": "Number of domestic companies listed on stock exchanges in the top 10 countries, {start} to {end}.",
+    "hashtags": [
+      "#stockmarket",
+      "#business",
+      "#india",
+      "#data",
+      "#shorts"
+    ],
+    "min_coverage": 0.6
+  },
+  {
+    "id": "university_students",
+    "indicator": "SE.TER.ENRL",
+    "indicator_name": "Enrolment in tertiary education, all programmes, both sexes (number)",
+    "start": 1990,
+    "end": 2025,
+    "kind": "count",
+    "sec_per_year": 1.65,
+    "title_lines": [
+      "Countries With the Most",
+      "University Students"
+    ],
+    "highlights": [
+      "University"
+    ],
+    "subtitle": "Students in tertiary education  ·  {start}–{end}  ·  Source: World Bank / UNESCO",
+    "question": "Did you go to college?",
+    "yt_title": "Countries With the Most University Students ({start}–{end}) 🎓 #shorts",
+    "hook": "Students in colleges and universities in the top 10 countries, {start} to {end}.",
+    "hashtags": [
+      "#education",
+      "#university",
+      "#india",
+      "#data",
+      "#shorts"
+    ],
+    "min_coverage": 0.5
+  },
+  {
+    "id": "electricity_use",
+    "indicator": "EG.USE.ELEC.KH.PC",
+    "indicator_name": "Electric power consumption (kWh per capita)",
+    "start": 1990,
+    "end": 2025,
+    "kind": "count",
+    "sec_per_year": 1.35,
+    "title_lines": [
+      "Countries Using the Most",
+      "Electricity Per Person"
+    ],
+    "highlights": [
+      "Electricity"
+    ],
+    "subtitle": "Electricity used per person per year (countries over 1M people)  ·  {start}–{end}  ·  Source: World Bank",
+    "question": "How much does your home use?",
+    "yt_title": "Countries Using the Most Electricity Per Person ({start}–{end}) ⚡ #shorts",
+    "hook": "Electricity used per person each year in the top 10 countries, {start} to {end}.",
+    "hashtags": [
+      "#energy",
+      "#electricity",
+      "#world",
+      "#data",
+      "#shorts"
+    ],
+    "min_population": 1000000.0,
+    "unit": "kWh"
+  },
+  {
+    "id": "rd_spending",
+    "indicator": "GB.XPD.RSDV.GD.ZS",
+    "indicator_name": "Research and development expenditure (% of GDP)",
+    "start": 1996,
+    "end": 2025,
+    "kind": "percent",
+    "sec_per_year": 1.7,
+    "title_lines": [
+      "Countries Betting Most",
+      "on Research"
+    ],
+    "highlights": [
+      "Research"
+    ],
+    "subtitle": "R&D spending as % of GDP (countries over 1M people)  ·  {start}–{end}  ·  Source: World Bank / UNESCO",
+    "question": "Should India spend more here?",
+    "yt_title": "Countries That Spend the Most on Research ({start}–{end}) 🧪 #shorts",
+    "hook": "Research and development spending as a share of the economy, top 10 countries, {start} to {end}.",
+    "hashtags": [
+      "#science",
+      "#innovation",
+      "#research",
+      "#data",
+      "#shorts"
+    ],
+    "min_coverage": 0.5,
+    "min_population": 1000000.0
+  },
+  {
+    "id": "women_parliament",
+    "indicator": "SG.GEN.PARL.ZS",
+    "indicator_name": "Proportion of seats held by women in national parliaments (%)",
+    "start": 1997,
+    "end": 2025,
+    "kind": "percent",
+    "sec_per_year": 1.9,
+    "title_lines": [
+      "Most Women in",
+      "Parliament"
+    ],
+    "highlights": [
+      "Women"
+    ],
+    "subtitle": "Share of parliament seats held by women  ·  {start}–{end}  ·  Source: World Bank",
+    "question": "Guess which country is #1?",
+    "yt_title": "Countries With the Most Women in Parliament ({start}–{end}) 🏛️ #shorts",
+    "hook": "Share of seats in national parliament held by women, top 10 countries, {start} to {end}.",
+    "hashtags": [
+      "#women",
+      "#politics",
+      "#equality",
+      "#data",
+      "#shorts"
+    ],
+    "min_population": 1000000.0
+  },
+  {
+    "id": "youngest",
+    "indicator": "SP.POP.0014.TO.ZS",
+    "indicator_name": "Population ages 0-14 (% of total population)",
+    "start": 1960,
+    "end": 2025,
+    "kind": "percent",
+    "sec_per_year": 0.7,
+    "title_lines": [
+      "The Youngest",
+      "Countries on Earth"
+    ],
+    "highlights": [
+      "Youngest"
+    ],
+    "subtitle": "Share of people under 15 (countries over 1M people)  ·  {start}–{end}  ·  Source: World Bank",
+    "question": "How old is your country?",
+    "yt_title": "The Youngest Countries in the World ({start}–{end}) 🍼 #shorts",
+    "hook": "Share of the population under 15 years old, top 10 countries, {start} to {end}.",
+    "hashtags": [
+      "#population",
+      "#youth",
+      "#world",
+      "#data",
+      "#shorts"
+    ],
+    "min_population": 1000000.0
+  },
+  {
+    "id": "container_ports",
+    "indicator": "IS.SHP.GOOD.TU",
+    "indicator_name": "Container port traffic (TEU: 20 foot equivalent units)",
+    "start": 2000,
+    "end": 2025,
+    "kind": "count",
+    "sec_per_year": 5.0,
+    "title_lines": [
+      "Countries With the",
+      "Busiest Ports"
+    ],
+    "highlights": [
+      "Ports"
+    ],
+    "subtitle": "Container port traffic, TEU  ·  {start}–{end}  ·  Source: World Bank",
+    "question": "How did your phone get to you?",
+    "yt_title": "Countries With the Busiest Container Ports ({start}–{end}) 🚢 #shorts",
+    "hook": "Shipping containers handled by each country's ports, top 10, {start} to {end}.",
+    "hashtags": [
+      "#shipping",
+      "#trade",
+      "#ports",
+      "#data",
+      "#shorts"
+    ],
+    "unit": "TEU"
+  },
+  {
+    "id": "tourism_receipts",
+    "indicator": "ST.INT.RCPT.CD",
+    "indicator_name": "International tourism, receipts (current US$)",
+    "start": 1995,
+    "end": 2025,
+    "kind": "usd",
+    "sec_per_year": 2.1,
+    "title_lines": [
+      "Countries Earning the",
+      "Most From Tourists"
+    ],
+    "highlights": [
+      "Tourists"
+    ],
+    "subtitle": "International tourism receipts, US$  ·  {start}–{end}  ·  Source: World Bank",
+    "question": "Where is your dream trip?",
+    "yt_title": "Countries That Earn the Most From Tourism ({start}–{end}) 🏖️ #shorts",
+    "hook": "Money spent by foreign visitors in the top 10 countries, {start} to {end}.",
+    "hashtags": [
+      "#travel",
+      "#tourism",
+      "#world",
+      "#data",
+      "#shorts"
+    ]
+  },
+  {
+    "id": "mil_gdp",
+    "indicator": "MS.MIL.XPND.GD.ZS",
+    "indicator_name": "Military expenditure (% of GDP)",
+    "start": 1990,
+    "end": 2025,
+    "kind": "percent",
+    "sec_per_year": 1.45,
+    "title_lines": [
+      "Biggest Military Spending",
+      "as Share of Economy"
+    ],
+    "highlights": [
+      "Military"
+    ],
+    "subtitle": "Military spending as % of GDP (countries over 5M people)  ·  {start}–{end}  ·  SIPRI via World Bank",
+    "question": "Did any country surprise you?",
+    "yt_title": "Countries Spending the Most of Their Economy on Military ({start}–{end}) 🪖 #shorts",
+    "hook": "Military spending as a share of the economy, top 10 countries, {start} to {end}.",
+    "hashtags": [
+      "#military",
+      "#defence",
+      "#geopolitics",
+      "#data",
+      "#shorts"
+    ],
+    "min_population": 5000000.0
+  }
+]

@@ -1,0 +1,58 @@
+{
+  "id": "t102",
+  "subject": "what happens after a password leak",
+  "yt_title": "Your Password Leaked. Here's What Happens Next 🔓 #shorts",
+  "scenes": [
+    {
+      "text": "Your password might already be for sale online, and you would never know it.",
+      "headline": "ALREADY LEAKED?",
+      "emoji": "🔓",
+      "stock": "hacker dark room"
+    },
+    {
+      "text": "When a website gets hacked, millions of emails and passwords can be dumped into one giant file.",
+      "headline": "DATA BREACH",
+      "emoji": "🗂️",
+      "stock": "server room"
+    },
+    {
+      "text": "Those files get copied, shared and sold in hidden corners of the internet.",
+      "headline": "SOLD ONLINE",
+      "emoji": "💰",
+      "stock": "dark laptop screen"
+    },
+    {
+      "text": "Then bots try your email and password on hundreds of other sites. This is called credential stuffing.",
+      "headline": "BOTS TRY IT",
+      "emoji": "🤖",
+      "stock": "code on screen"
+    },
+    {
+      "text": "If you reused that password, one leak can unlock your email, your shopping and even your bank.",
+      "headline": "MASTER KEY",
+      "emoji": "🔑",
+      "stock": "keys door lock"
+    },
+    {
+      "text": "The fix: a unique password for every site, a password manager to remember them, and two-factor login switched on.",
+      "headline": "UNIQUE = SAFE",
+      "emoji": "🛡️",
+      "stock": "password manager phone"
+    },
+    {
+      "text": "Follow Wonderlooping for more curious stuff.",
+      "headline": "FOLLOW FOR MORE",
+      "emoji": "🔁",
+      "stock": "laptop lock screen"
+    }
+  ],
+  "description": "When a site is breached, leaked passwords are shared and then tested on other sites by bots, a trick called credential stuffing. Unique passwords, a password manager and two-factor authentication stop one leak from becoming many.\n\nFollow Wonderlooping for curious stuff every day! 🌀",
+  "tags": [
+    "password",
+    "data breach",
+    "cybersecurity",
+    "online safety",
+    "credential stuffing",
+    "shorts"
+  ]
+}

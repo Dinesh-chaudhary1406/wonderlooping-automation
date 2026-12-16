@@ -1,0 +1,16 @@
+{
+  "id": "t213",
+  "subject": "why 0.999 repeating equals 1",
+  "yt_title": "Why 0.999... Is Exactly Equal to 1 🤯 #shorts",
+  "scenes": [
+    {"text": "Zero point nine, with nines repeating forever, is exactly equal to one. Not almost. Exactly. Here's the proof.", "headline": "0.999... = 1", "emoji": "🤯", "stock": "math chalkboard"},
+    {"text": "Start with one third. As a decimal, it's zero point three three three, going on forever.", "headline": "ONE THIRD", "emoji": "🍰", "stock": "cake slice"},
+    {"text": "Three thirds make one whole. But three times zero point three repeating is zero point nine repeating.", "headline": "TIMES THREE", "emoji": "✖️", "stock": "chalk writing"},
+    {"text": "So zero point nine repeating and one must be the same number.", "headline": "SAME NUMBER", "emoji": "⚖️", "stock": "balance scale"},
+    {"text": "Another way: between any two different numbers, there's always another number. Try finding one between these two. You can't.", "headline": "NOTHING BETWEEN", "emoji": "🔍", "stock": "magnifying glass"},
+    {"text": "The key is that forever really means forever. There's no last nine where a gap could hide. They're just two ways of writing one.", "headline": "TWO NAMES", "emoji": "🎭", "stock": "infinity loop"},
+    {"text": "Follow Wonderlooping for more curious stuff.", "headline": "FOLLOW FOR MORE", "emoji": "🔁", "stock": "numbers abstract"}
+  ],
+  "description": "0.999 repeating is exactly 1. Since 1/3 = 0.333... and three thirds make 1, three times 0.333... = 0.999... = 1; and there is no number between them.\n\nFollow Wonderlooping for curious stuff every day! 🌀",
+  "tags": ["math", "0.999", "infinity", "math puzzle", "numbers", "shorts"]
+}

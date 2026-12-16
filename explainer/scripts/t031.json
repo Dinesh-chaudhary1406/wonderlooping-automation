@@ -1,0 +1,16 @@
+{
+  "id": "t031",
+  "subject": "why the sky looks blue",
+  "yt_title": "Why Isn't the Sky Purple? 🌤️ #shorts",
+  "scenes": [
+    {"text": "Violet light scatters even more than blue. So why isn't the sky purple?", "headline": "WHY BLUE?", "emoji": "🌤️", "stock": "blue sky clouds"},
+    {"text": "Sunlight looks white, but it's a mix of every color of the rainbow.", "headline": "ALL COLORS", "emoji": "🌈", "stock": "prism rainbow light"},
+    {"text": "When it hits the air, tiny gas molecules bounce short wavelengths around far more than long ones.", "headline": "SCATTERING", "emoji": "💥", "stock": "sunlight through clouds"},
+    {"text": "Blue gets scattered across the whole sky, so blue light reaches your eyes from every direction.", "headline": "BLUE EVERYWHERE", "emoji": "💙", "stock": "clear blue sky"},
+    {"text": "Violet scatters even more, but the Sun sends out less of it, and our eyes are much more sensitive to blue.", "headline": "WHY NOT VIOLET?", "emoji": "👁️", "stock": "eye close up"},
+    {"text": "At sunset, light crosses much more air. The blue gets scattered away, leaving reds and oranges.", "headline": "SUNSET RED", "emoji": "🌅", "stock": "sunset"},
+    {"text": "Follow Wonderlooping for more curious stuff.", "headline": "FOLLOW FOR MORE", "emoji": "🔁", "stock": "sky timelapse"}
+  ],
+  "description": "The sky is blue because air scatters short wavelengths of sunlight in every direction. Violet scatters even more, but the Sun emits less of it and our eyes favour blue.\n\nFollow Wonderlooping for curious stuff every day! 🌀",
+  "tags": ["sky", "physics", "science", "light", "facts", "shorts"]
+}

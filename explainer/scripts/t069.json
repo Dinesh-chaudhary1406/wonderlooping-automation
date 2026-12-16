@@ -1,0 +1,16 @@
+{
+  "id": "t069",
+  "subject": "why time zones are irregular",
+  "yt_title": "The Country That Skipped a Whole Day 📅 #shorts",
+  "scenes": [
+    {"text": "In theory, the world has 24 neat time zones, each 15 degrees wide. In reality, the map looks like a jigsaw puzzle.", "headline": "MESSY MAP", "emoji": "🧩", "stock": "world map"},
+    {"text": "Before the late 1800s, most towns used local sun time, so nearby cities' clocks differed by minutes.", "headline": "SUN TIME", "emoji": "🌞", "stock": "sun over town"},
+    {"text": "Railways made that chaos for timetables, so countries began adopting standard time zones.", "headline": "TRAIN TROUBLE", "emoji": "🚂", "stock": "old steam train"},
+    {"text": "But governments choose zones, not geometry. China stretches across roughly five zones of longitude, yet uses a single official time.", "headline": "ONE CLOCK", "emoji": "🕰️", "stock": "clock tower"},
+    {"text": "Some zones aren't whole hours. India is UTC plus five and a half, and Nepal is plus five forty-five.", "headline": "HALF HOURS", "emoji": "⏱️", "stock": "clocks on wall"},
+    {"text": "In 2011, Samoa jumped across the International Date Line to line up with its trading partners. It skipped December 30th entirely.", "headline": "SKIPPED A DAY", "emoji": "📅", "stock": "calendar pages"},
+    {"text": "Follow Wonderlooping for more curious stuff.", "headline": "FOLLOW FOR MORE", "emoji": "🔁", "stock": "city clock night"}
+  ],
+  "description": "Time zones are set by governments, so they bend around borders and politics. China uses one time zone, India and Nepal use half- and quarter-hour offsets, and Samoa skipped 30 December 2011.\n\nFollow Wonderlooping for curious stuff every day! 🌀",
+  "tags": ["time zones", "geography", "maps", "samoa", "geography facts", "shorts"]
+}

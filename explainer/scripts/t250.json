@@ -1,0 +1,16 @@
+{
+  "id": "t250",
+  "subject": "how drinking water reaches city homes",
+  "yt_title": "How Clean Water Reaches Your Tap 🚰 #shorts",
+  "scenes": [
+    {"text": "Turn on a tap and clean water appears. Behind that simple twist is a journey that can stretch many kilometres.", "headline": "THE JOURNEY", "emoji": "🚰", "stock": "water tap"},
+    {"text": "It starts at a river, lake, reservoir or underground well. That raw water can carry mud, germs and leaves.", "headline": "RAW WATER", "emoji": "🏞️", "stock": "river lake"},
+    {"text": "At a treatment plant, chemicals make tiny particles clump together, so they sink to the bottom.", "headline": "CLUMP & SINK", "emoji": "🧪", "stock": "water treatment plant"},
+    {"text": "Then the water trickles through layers of sand and gravel, which filter out much of what's left.", "headline": "SAND FILTER", "emoji": "⏳", "stock": "sand gravel"},
+    {"text": "Chlorine or other disinfectants kill germs. A tiny amount often stays in the water to help keep it safe in the pipes.", "headline": "GERM KILLER", "emoji": "🦠", "stock": "clean water glass"},
+    {"text": "Pumps push it up into high tanks and towers. From up there, gravity provides the pressure that sends water through pipes to homes.", "headline": "GRAVITY POWER", "emoji": "⬇️", "stock": "water tower"},
+    {"text": "Follow Wonderlooping for more curious stuff.", "headline": "FOLLOW FOR MORE", "emoji": "🔁", "stock": "drinking water glass"}
+  ],
+  "description": "City water is drawn from rivers, lakes or wells, then treated by clumping, settling, sand filtration and disinfection. Pumps lift it into tanks and towers, and gravity pushes it through pipes to homes.\n\nFollow Wonderlooping for curious stuff every day! 🌀",
+  "tags": ["drinking water", "water supply", "infrastructure", "engineering", "how things work", "shorts"]
+}

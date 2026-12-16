@@ -1,0 +1,16 @@
+{
+  "id": "t225",
+  "subject": "how brain-computer interfaces work",
+  "yt_title": "How Brain-Computer Interfaces Turn Thoughts Into Clicks 🧠 #shorts",
+  "scenes": [
+    {"text": "Some people who can't move are controlling computers using only signals from their brain. Here's how it works.", "headline": "BRAIN CONTROL", "emoji": "🧠", "stock": "brain neurons"},
+    {"text": "Your brain cells talk using tiny electrical pulses. When you plan a movement, a pattern of pulses fires.", "headline": "ELECTRIC TALK", "emoji": "⚡", "stock": "neurons firing"},
+    {"text": "A brain-computer interface listens in. Some use caps with sensors on the scalp; others use tiny electrodes implanted in the brain.", "headline": "LISTENING IN", "emoji": "🎧", "stock": "eeg cap"},
+    {"text": "Software learns which patterns mean move left or click. The person practises, and the computer gets better.", "headline": "LEARNING PATTERNS", "emoji": "💻", "stock": "computer cursor"},
+    {"text": "In trials, people with paralysis have moved cursors and robotic arms, and some have turned attempted speech into text on a screen.", "headline": "REAL RESULTS", "emoji": "🦾", "stock": "robotic arm"},
+    {"text": "But these systems don't read private thoughts. They decode specific signals, and most are still experimental.", "headline": "NOT MIND READING", "emoji": "🔬", "stock": "laboratory"},
+    {"text": "Follow Wonderlooping for more curious stuff.", "headline": "FOLLOW FOR MORE", "emoji": "🔁", "stock": "futuristic technology"}
+  ],
+  "description": "Brain-computer interfaces record electrical brain activity and use software to decode it into commands. In clinical trials, people with paralysis have controlled cursors, robotic arms and speech-to-text, but the technology is still mostly experimental.\n\nFollow Wonderlooping for curious stuff every day! 🌀",
+  "tags": ["brain computer interface", "neuroscience", "future tech", "technology", "science", "shorts"]
+}

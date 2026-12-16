@@ -1,0 +1,58 @@
+{
+  "id": "t103",
+  "subject": "why public Wi-Fi can be risky",
+  "yt_title": "Free Wi-Fi Has a Hidden Catch 📶 #shorts",
+  "scenes": [
+    {
+      "text": "That free café Wi-Fi might not belong to the café at all.",
+      "headline": "WHOSE WI-FI?",
+      "emoji": "📶",
+      "stock": "coffee shop laptop"
+    },
+    {
+      "text": "Anyone can set up a hotspot with a friendly name like Free Airport WiFi. It's called an evil twin.",
+      "headline": "EVIL TWIN",
+      "emoji": "👥",
+      "stock": "airport waiting area"
+    },
+    {
+      "text": "Connect to it, and the person running it can see which sites you visit and try to push you to fake login pages.",
+      "headline": "WATCHING YOU",
+      "emoji": "👀",
+      "stock": "person using phone cafe"
+    },
+    {
+      "text": "On open networks, people nearby may also snoop on any traffic that isn't encrypted.",
+      "headline": "OPEN NETWORK",
+      "emoji": "🔓",
+      "stock": "public wifi sign"
+    },
+    {
+      "text": "The good news: most sites now use HTTPS, which scrambles what you send, so the risk is lower than it used to be.",
+      "headline": "HTTPS HELPS",
+      "emoji": "🔐",
+      "stock": "browser address bar"
+    },
+    {
+      "text": "Still, confirm the exact network name with staff, turn off auto-connect, and use mobile data or a trusted VPN for banking.",
+      "headline": "STAY SHARP",
+      "emoji": "🛡️",
+      "stock": "smartphone settings"
+    },
+    {
+      "text": "Follow Wonderlooping for more curious stuff.",
+      "headline": "FOLLOW FOR MORE",
+      "emoji": "🔁",
+      "stock": "city wifi phone"
+    }
+  ],
+  "description": "Public Wi-Fi can be risky because fake 'evil twin' hotspots and open networks let others watch or redirect your traffic. HTTPS has lowered the risk, but checking the network name and avoiding sensitive tasks still helps.\n\nFollow Wonderlooping for curious stuff every day! 🌀",
+  "tags": [
+    "public wifi",
+    "cybersecurity",
+    "online safety",
+    "privacy",
+    "hotspot",
+    "shorts"
+  ]
+}

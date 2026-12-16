@@ -1,0 +1,16 @@
+{
+  "id": "t232",
+  "subject": "how notifications interrupt focus",
+  "yt_title": "What One Notification Does to Your Focus 🔔 #shorts",
+  "scenes": [
+    {"text": "A buzz lasts one second. But getting your focus back can take much, much longer.", "headline": "ONE BUZZ", "emoji": "🔔", "stock": "phone notification"},
+    {"text": "When a notification arrives, your attention jumps, even if you don't pick up the phone.", "headline": "ATTENTION JUMP", "emoji": "🐇", "stock": "phone on desk"},
+    {"text": "Part of your mind keeps wondering what it was. Researchers call this leftover distraction attention residue.", "headline": "LEFTOVER THOUGHTS", "emoji": "🧠", "stock": "student studying"},
+    {"text": "Studies of office workers by researcher Gloria Mark found it can take over twenty minutes to get back to an interrupted task.", "headline": "20+ MINUTES", "emoji": "⏳", "stock": "office worker"},
+    {"text": "Switching back and forth also makes mistakes more likely, because the brain can't fully focus on two demanding things at once.", "headline": "SWITCH COST", "emoji": "🔀", "stock": "multitasking"},
+    {"text": "That's why many people batch their notifications, or silence them during deep work. The messages can wait; your focus is worth protecting.", "headline": "BATCH IT", "emoji": "📦", "stock": "do not disturb phone"},
+    {"text": "Follow Wonderlooping for more curious stuff.", "headline": "FOLLOW FOR MORE", "emoji": "🔁", "stock": "calm desk"}
+  ],
+  "description": "Notifications pull attention away even when ignored, leaving attention residue. Research by Gloria Mark found returning to an interrupted task can take over 20 minutes, so batching or silencing alerts can help focus.\n\nFollow Wonderlooping for curious stuff every day! 🌀",
+  "tags": ["notifications", "focus", "psychology", "productivity", "digital habits", "shorts"]
+}

@@ -1,0 +1,17 @@
+{
+  "id": "t100",
+  "subject": "how robots learn to grasp objects",
+  "yt_title": "Why Picking Up a Cup Is Hard for Robots 🦾 #shorts",
+  "scenes": [
+    {"text": "A toddler can pick up a grape without squashing it. For robots, that's surprisingly hard.", "headline": "TODDLER WINS", "emoji": "🍇", "stock": "grapes"},
+    {"text": "Factory robots grab the same part in the same spot. The real world is messy, with odd shapes, slippery surfaces and clutter.", "headline": "MESSY WORLD", "emoji": "🏭", "stock": "factory robots"},
+    {"text": "So researchers let robots learn by trial and error: try a grip, see if it holds, adjust.", "headline": "TRIAL & ERROR", "emoji": "🤖", "stock": "robot arm"},
+    {"text": "In one Google experiment, robot arms made hundreds of thousands of grasp attempts, learning which grips work.", "headline": "ARM FARM", "emoji": "🦾", "stock": "robotic arms lab"},
+    {"text": "Simulation speeds things up. Robots practise in virtual worlds with random shapes and lighting, then transfer the skills.", "headline": "VIRTUAL PRACTICE", "emoji": "🎮", "stock": "3d simulation"},
+    {"text": "Some copy human demonstrations, and touch sensors help them feel slipping.", "headline": "LEARN BY COPYING", "emoji": "✋", "stock": "robot hand"},
+    {"text": "This is Moravec's paradox: things effortless for us, like grabbing a cup, are often harder for machines than chess.", "headline": "MORAVEC'S PARADOX", "emoji": "♟️", "stock": "chess board"},
+    {"text": "Follow Wonderlooping for more curious stuff.", "headline": "FOLLOW FOR MORE", "emoji": "🔁", "stock": "robot arm"}
+  ],
+  "description": "Robots struggle with grasping because real objects vary in shape, weight and friction. Researchers use trial-and-error learning, simulation, human demonstrations and touch sensing, illustrating Moravec's paradox.\n\nFollow Wonderlooping for curious stuff every day! 🌀",
+  "tags": ["robotics", "ai", "robots", "machine learning", "technology", "shorts"]
+}

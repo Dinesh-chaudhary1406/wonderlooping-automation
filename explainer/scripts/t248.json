@@ -1,0 +1,16 @@
+{
+  "id": "t248",
+  "subject": "how dams generate electricity",
+  "yt_title": "How a Dam Turns Falling Water Into Electricity 💡 #shorts",
+  "scenes": [
+    {"text": "A dam doesn't just hold back a river. In a way, it's a giant battery made of water, waiting to fall.", "headline": "WATER BATTERY", "emoji": "🏞️", "stock": "hydroelectric dam"},
+    {"text": "Water stored high up in a reservoir has energy because of its height. The higher it sits, the more energy it holds.", "headline": "HEIGHT = ENERGY", "emoji": "⛰️", "stock": "reservoir lake"},
+    {"text": "Gates open and water rushes down a huge pipe called a penstock, picking up speed.", "headline": "PENSTOCK", "emoji": "💧", "stock": "rushing water"},
+    {"text": "At the bottom, it slams into the blades of a turbine and spins it, like a giant water wheel.", "headline": "SPIN THE TURBINE", "emoji": "🌀", "stock": "turbine"},
+    {"text": "The turbine turns a generator, where magnets spin past coils of wire, and that motion creates electricity.", "headline": "GENERATOR", "emoji": "⚡", "stock": "power lines"},
+    {"text": "The water flows on downstream. As of the mid-2020s, hydropower makes roughly 15 percent of the world's electricity, more than any other renewable.", "headline": "CLEAN POWER", "emoji": "🔌", "stock": "city lights night"},
+    {"text": "Follow Wonderlooping for more curious stuff.", "headline": "FOLLOW FOR MORE", "emoji": "🔁", "stock": "waterfall"}
+  ],
+  "description": "Hydroelectric dams store water high in a reservoir, then let it fall through a penstock to spin turbines and generators. Hydropower supplies roughly 15 percent of global electricity.\n\nFollow Wonderlooping for curious stuff every day! 🌀",
+  "tags": ["hydropower", "dams", "electricity", "renewable energy", "engineering", "shorts"]
+}

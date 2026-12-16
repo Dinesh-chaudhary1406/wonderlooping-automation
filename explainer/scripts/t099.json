@@ -1,0 +1,17 @@
+{
+  "id": "t099",
+  "subject": "what a digital twin is",
+  "yt_title": "What Is a Digital Twin? 💻 #shorts",
+  "scenes": [
+    {"text": "Imagine a jet engine with a copy of itself inside a computer, updating while the real one flies.", "headline": "TWIN ENGINE", "emoji": "✈️", "stock": "jet engine"},
+    {"text": "That's a digital twin: a virtual model of a real object, machine or city, kept in sync with it.", "headline": "VIRTUAL COPY", "emoji": "💻", "stock": "3d model screen"},
+    {"text": "Sensors stream data like temperature and vibration, so the twin mirrors what's happening right now.", "headline": "LIVE SENSORS", "emoji": "📡", "stock": "industrial sensors"},
+    {"text": "Engineers can test ideas on the twin without risking the real thing.", "headline": "SAFE TESTING", "emoji": "🧪", "stock": "engineer computer"},
+    {"text": "Twins also spot early warning signs, so parts are fixed before they break. That's predictive maintenance.", "headline": "FIX EARLY", "emoji": "🔧", "stock": "maintenance worker"},
+    {"text": "They're used for factories and buildings. Singapore even built a virtual 3D model of the whole city.", "headline": "CITY TWINS", "emoji": "🏙️", "stock": "singapore skyline"},
+    {"text": "The idea has roots at NASA, whose ground simulators helped solve problems during missions like Apollo 13.", "headline": "NASA ROOTS", "emoji": "🚀", "stock": "rocket launch"},
+    {"text": "Follow Wonderlooping for more curious stuff.", "headline": "FOLLOW FOR MORE", "emoji": "🔁", "stock": "futuristic technology"}
+  ],
+  "description": "A digital twin is a virtual model kept in sync with a real object or system using sensor data, used for testing, predictive maintenance and planning. The concept has roots in NASA's use of ground simulators.\n\nFollow Wonderlooping for curious stuff every day! 🌀",
+  "tags": ["digital twin", "technology", "engineering", "iot", "innovation", "shorts"]
+}

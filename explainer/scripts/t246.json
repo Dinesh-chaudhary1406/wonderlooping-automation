@@ -1,0 +1,16 @@
+{
+  "id": "t246",
+  "subject": "how traffic signals coordinate intersections",
+  "yt_title": "How Traffic Lights Know When to Change 🚦 #shorts",
+  "scenes": [
+    {"text": "Stuck at a red light with no other cars around? Some signals are smarter than that. Here's how they work.", "headline": "RED AGAIN?", "emoji": "🚦", "stock": "traffic light red"},
+    {"text": "The simplest signals run on a fixed timer, repeating the same pattern, often with different plans for rush hour.", "headline": "FIXED TIMER", "emoji": "⏱️", "stock": "intersection"},
+    {"text": "Others sense traffic. Wire loops under the road, or cameras, detect waiting vehicles and give them a green.", "headline": "CAR SENSORS", "emoji": "📷", "stock": "road camera"},
+    {"text": "Along a busy road, signals can be timed so a driver at steady speed hits green after green. That's called a green wave.", "headline": "GREEN WAVE", "emoji": "🟢", "stock": "city traffic flow"},
+    {"text": "Some cities use adaptive systems that keep adjusting timings based on live traffic across the network.", "headline": "ADAPTIVE", "emoji": "🧠", "stock": "traffic control room"},
+    {"text": "For safety, a separate monitor makes sure crossing roads never get green together. If something fails, it switches to a safe mode.", "headline": "SAFETY CHECK", "emoji": "🛡️", "stock": "pedestrian crossing"},
+    {"text": "Follow Wonderlooping for more curious stuff.", "headline": "FOLLOW FOR MORE", "emoji": "🔁", "stock": "night traffic"}
+  ],
+  "description": "Traffic signals run on fixed timers, react to vehicle sensors, or adapt to live traffic, and can be coordinated into green waves. Safety monitors prevent conflicting greens.\n\nFollow Wonderlooping for curious stuff every day! 🌀",
+  "tags": ["traffic lights", "transport", "engineering", "cities", "infrastructure", "shorts"]
+}

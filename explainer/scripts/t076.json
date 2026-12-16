@@ -1,0 +1,16 @@
+{
+  "id": "t076",
+  "subject": "how UPI transactions work",
+  "yt_title": "What Happens in the 2 Seconds of a UPI Payment 📱 #shorts",
+  "scenes": [
+    {"text": "You scan, enter your PIN, and money moves in about two seconds. Here's what happens in between.", "headline": "2 SECONDS", "emoji": "📱", "stock": "phone payment qr code"},
+    {"text": "When you scan a QR code, your app reads the receiver's UPI ID, a simple address instead of a bank account number.", "headline": "UPI ID", "emoji": "📲", "stock": "scanning qr code"},
+    {"text": "Your app sends the request to NPCI, the national network that connects the banks.", "headline": "NPCI SWITCH", "emoji": "🔀", "stock": "network servers"},
+    {"text": "NPCI routes it to your bank, which checks your PIN and takes the money from your account.", "headline": "PIN CHECK", "emoji": "🔐", "stock": "bank building"},
+    {"text": "Then NPCI tells the receiver's bank to add the money, and both of you get a confirmation.", "headline": "MONEY IN", "emoji": "✅", "stock": "smartphone notification"},
+    {"text": "Your app, a national switch and two banks, all talking in a couple of seconds, billions of times a month.", "headline": "BILLIONS", "emoji": "🚀", "stock": "busy street market india"},
+    {"text": "Follow Wonderlooping for more curious stuff.", "headline": "FOLLOW FOR MORE", "emoji": "🔁", "stock": "city night"}
+  ],
+  "description": "How does a UPI payment work? Your app sends the request through NPCI to your bank, which checks your PIN and debits you, then the receiver's bank is credited, all in seconds.\n\nFollow Wonderlooping for curious stuff every day! 🌀",
+  "tags": ["UPI", "india", "money", "payments", "technology", "shorts"]
+}

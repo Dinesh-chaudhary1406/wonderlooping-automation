@@ -1,0 +1,17 @@
+{
+  "id": "t045",
+  "subject": "how we find exoplanets",
+  "yt_title": "How We Find Planets We Can't Even See 🪐 #shorts",
+  "scenes": [
+    {"text": "Planets around other stars are too faint to see. So how have we found thousands?", "headline": "HIDDEN WORLDS", "emoji": "🪐", "stock": "exoplanet animation"},
+    {"text": "The main trick: when a planet passes in front of its star, the star dims slightly.", "headline": "TINY DIP", "emoji": "📉", "stock": "star glowing space"},
+    {"text": "Telescopes like Kepler and TESS watched huge numbers of stars for these regular little dips.", "headline": "STAR WATCH", "emoji": "🔭", "stock": "space telescope"},
+    {"text": "Another method spots a wobble, as the planet's gravity tugs its star back and forth.", "headline": "STAR WOBBLE", "emoji": "🌟", "stock": "bright star"},
+    {"text": "In 1995, this wobble revealed the first planet around a Sun-like star. It later won a Nobel Prize.", "headline": "NOBEL FIND", "emoji": "🏆", "stock": "observatory dome"},
+    {"text": "Today, telescopes like James Webb can even study the gases in some exoplanet atmospheres.", "headline": "ALIEN AIR", "emoji": "🌫️", "stock": "james webb telescope"},
+    {"text": "Only a small fraction have been photographed directly. Most are known by the dips and wobbles they cause.", "headline": "SHADOW CLUES", "emoji": "🕵️", "stock": "starry night sky"},
+    {"text": "Follow Wonderlooping for more curious stuff.", "headline": "FOLLOW FOR MORE", "emoji": "🔁", "stock": "milky way"}
+  ],
+  "description": "Most exoplanets are found indirectly: by the tiny dimming as they pass in front of their star, or by the wobble their gravity causes. The first planet around a Sun-like star was found in 1995, and thousands are now known.\n\nFollow Wonderlooping for curious stuff every day! 🌀",
+  "tags": ["exoplanets", "astronomy", "space", "telescopes", "science", "shorts"]
+}

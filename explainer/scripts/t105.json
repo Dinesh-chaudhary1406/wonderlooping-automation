@@ -1,0 +1,64 @@
+{
+  "id": "t105",
+  "subject": "what a VPN does and does not hide",
+  "yt_title": "What a VPN Hides... and What It Doesn't 🕶️ #shorts",
+  "scenes": [
+    {
+      "text": "A VPN does not make you invisible online. Here's what it really does.",
+      "headline": "NOT INVISIBLE",
+      "emoji": "🕶️",
+      "stock": "person laptop hoodie"
+    },
+    {
+      "text": "It builds an encrypted tunnel from your device to the VPN company's server. Your traffic travels inside it.",
+      "headline": "SECRET TUNNEL",
+      "emoji": "🚇",
+      "stock": "tunnel lights"
+    },
+    {
+      "text": "So your Wi-Fi owner and internet provider can see you're using a VPN, but not which sites you visit.",
+      "headline": "PROVIDER BLIND",
+      "emoji": "🙈",
+      "stock": "router lights"
+    },
+    {
+      "text": "Websites see the VPN server's address instead of yours, which hides your rough location.",
+      "headline": "IP HIDDEN",
+      "emoji": "📍",
+      "stock": "world map digital"
+    },
+    {
+      "text": "But log into Google or Instagram, and they still know who you are. Cookies can track you too.",
+      "headline": "STILL TRACKED",
+      "emoji": "🍪",
+      "stock": "social media login"
+    },
+    {
+      "text": "A VPN won't stop phishing or malware either. Click a fake link, and it can't save you.",
+      "headline": "NO SCAM SHIELD",
+      "emoji": "🎣",
+      "stock": "phishing email"
+    },
+    {
+      "text": "The twist: the VPN company can now see which sites you visit. You're not removing trust, just moving it.",
+      "headline": "MOVED TRUST",
+      "emoji": "🤝",
+      "stock": "handshake business"
+    },
+    {
+      "text": "Follow Wonderlooping for more curious stuff.",
+      "headline": "FOLLOW FOR MORE",
+      "emoji": "🔁",
+      "stock": "network cables"
+    }
+  ],
+  "description": "A VPN encrypts your traffic and hides your IP address from websites and your local network, but it does not hide you from sites you log into, stop phishing, or remove the need to trust the VPN provider.\n\nFollow Wonderlooping for curious stuff every day! 🌀",
+  "tags": [
+    "vpn",
+    "privacy",
+    "cybersecurity",
+    "internet",
+    "online safety",
+    "shorts"
+  ]
+}
